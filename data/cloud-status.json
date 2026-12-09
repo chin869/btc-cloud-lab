@@ -1,18 +1,18 @@
 {
   "version": 2,
   "strategyVersion": "paper-v3",
-  "lastRunAt": "2026-12-08T20:01:47.304Z",
-  "lastSuccessAt": "2026-12-08T20:01:50.703Z",
+  "lastRunAt": "2026-12-09T04:42:37.421Z",
+  "lastSuccessAt": "2026-12-09T04:42:41.055Z",
   "collector": {
     "version": 1,
-    "lastAttemptAt": "2026-12-08T20:01:48.217Z",
-    "lastSuccessAt": "2026-12-08T20:01:48.398Z",
+    "lastAttemptAt": "2026-12-09T04:42:38.149Z",
+    "lastSuccessAt": "2026-12-09T04:42:38.347Z",
     "lastError": null,
     "counts": {
-      "funding": 829,
-      "openInterest": 2310,
-      "longShort": 2310,
-      "taker": 2311
+      "funding": 830,
+      "openInterest": 2318,
+      "longShort": 2318,
+      "taker": 2319
     },
     "sources": {
       "funding": {
@@ -39,45 +39,53 @@
   },
   "decision": {
     "ok": true,
-    "signal": "HOLD",
-    "mode": "experimental-unvalidated",
-    "probabilityUp": 0.4944730171547354,
-    "confidence": 50.55269828452646,
+    "signal": "BUY",
+    "mode": "validated",
+    "probabilityUp": 0.5051182924159298,
+    "confidence": 55.51182924159298,
     "horizonProbabilities": {
-      "1h": 0.44139722253771474,
-      "4h": 0.47949885656460073,
-      "24h": 0.5322415349058467
+      "1h": 0.45423558823552496,
+      "4h": 0.5048315773975771,
+      "24h": 0.5307746807698966
     },
     "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
     "confidenceKind": "heuristic-score-not-win-probability",
     "evidence": {
-      "validatedVotes": [],
-      "supportingVotes": 0,
-      "supportingHorizons": 0,
-      "agreement": 0
+      "validatedVotes": [
+        {
+          "key": "24h",
+          "action": "LONG",
+          "weight": 1.6,
+          "source": "Derivatives 24h",
+          "probabilityUp": 0.5766549365944091
+        }
+      ],
+      "supportingVotes": 1,
+      "supportingHorizons": 1,
+      "agreement": 1
     },
-    "reason": "研究模式 HOLD；模型原始機率均值 49.4%，不代表實際交易勝率。",
-    "generatedAt": "2026-12-08T20:01:50.703Z",
-    "modelAsOf": 1796759999999,
+    "reason": "模型檢查通過票：Derivatives 24h LONG；支持 1 個週期。信心分數不是勝率。",
+    "generatedAt": "2026-12-09T04:42:41.055Z",
+    "modelAsOf": 1796788799999,
     "marketType": "USDT_M_BTC_PERPETUAL",
     "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
     "venue": "OKX",
-    "candleTs": 1796760000000,
-    "price": 47661.8,
+    "candleTs": 1796791260000,
+    "price": 47421.2,
     "market": {
-      "candleTs": 1796760000000,
-      "closedAt": 1796760059999,
-      "price": 47661.8,
-      "open": 47654.4,
-      "high": 47680.9,
-      "low": 47619.2,
-      "atr": 48.57142857143013,
-      "atrPct": 0.0010190850654282911,
-      "rsi": 60.468272819817344,
-      "emaFast": 47627.59699469465,
-      "emaSlow": 47617.366790367276,
-      "momentum5": 0.0013782612897670354,
-      "volumeRatio": 0.6134154867417823
+      "candleTs": 1796791260000,
+      "closedAt": 1796791319999,
+      "price": 47421.2,
+      "open": 47417.4,
+      "high": 47425.8,
+      "low": 47401.9,
+      "atr": 39.15714285714317,
+      "atrPct": 0.0008257307461039192,
+      "rsi": 69.09347111319752,
+      "emaFast": 47419.679516989054,
+      "emaSlow": 47400.69826893405,
+      "momentum5": -0.0009564620175028793,
+      "volumeRatio": 0.5068484463520373
     },
     "currentRegime": "RANGE",
     "mainValidated": {
@@ -89,19 +97,19 @@
     "feedWarnings": []
   },
   "run": {
-    "id": "48148932152",
+    "id": "48230496864",
     "attempt": "1",
     "event": "schedule",
-    "codeRevision": "354d9b15e3d0a8f8df747a7d04275b71f35a1052"
+    "codeRevision": "96c36d5a5d2cfbd618cac73767620202fc076766"
   },
   "health": {
     "status": "ok",
-    "lastAttemptAt": "2026-12-08T20:01:50.703Z",
-    "lastCheckedCandleAt": "2026-12-08T20:00:59.999Z",
-    "quoteAt": "2026-12-08T20:00:59.999Z",
-    "intervalMinutes": 726.8785666666666,
+    "lastAttemptAt": "2026-12-09T04:42:41.055Z",
+    "lastCheckedCandleAt": "2026-12-09T04:41:59.999Z",
+    "quoteAt": "2026-12-09T04:41:59.999Z",
+    "intervalMinutes": 520.8392,
     "expectedIntervalMinutes": 5,
-    "processedMinutes": 726,
+    "processedMinutes": 0,
     "gap": null,
     "venue": "OKX",
     "indicatorContextComplete": true,
@@ -113,5 +121,5 @@
       "尚未模擬維持保證金與交易所強平"
     ]
   },
-  "durationSeconds": 3.615
+  "durationSeconds": 3.692
 }
