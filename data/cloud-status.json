@@ -1,18 +1,18 @@
 {
   "version": 2,
   "strategyVersion": "paper-v3",
-  "lastRunAt": "2026-12-10T07:52:15.429Z",
-  "lastSuccessAt": "2026-12-10T07:52:19.815Z",
+  "lastRunAt": "2026-12-11T00:54:45.867Z",
+  "lastSuccessAt": "2026-12-11T00:54:50.453Z",
   "collector": {
     "version": 1,
-    "lastAttemptAt": "2026-12-10T07:52:16.776Z",
-    "lastSuccessAt": "2026-12-10T07:52:16.988Z",
+    "lastAttemptAt": "2026-12-11T00:54:47.311Z",
+    "lastSuccessAt": "2026-12-11T00:54:47.573Z",
     "lastError": null,
     "counts": {
-      "funding": 833,
-      "openInterest": 2345,
-      "longShort": 2345,
-      "taker": 2346
+      "funding": 836,
+      "openInterest": 2362,
+      "longShort": 2362,
+      "taker": 2363
     },
     "sources": {
       "funding": {
@@ -41,12 +41,12 @@
     "ok": true,
     "signal": "BUY",
     "mode": "validated",
-    "probabilityUp": 0.5356183071509381,
-    "confidence": 58.561830715093805,
+    "probabilityUp": 0.46942871984058065,
+    "confidence": 58.057128015941935,
     "horizonProbabilities": {
-      "1h": 0.47516220624666194,
-      "4h": 0.5372526805923121,
-      "24h": 0.5646205775220453
+      "1h": 0.4738649163992039,
+      "4h": 0.48356510153442417,
+      "24h": 0.45660833529088624
     },
     "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
     "confidenceKind": "heuristic-score-not-win-probability",
@@ -57,7 +57,7 @@
           "action": "LONG",
           "weight": 1.6,
           "source": "Derivatives 24h",
-          "probabilityUp": 0.6593749263854731
+          "probabilityUp": 0.5762324568193027
         }
       ],
       "supportingVotes": 1,
@@ -65,29 +65,29 @@
       "agreement": 1
     },
     "reason": "模型檢查通過票：Derivatives 24h LONG；支持 1 個週期。信心分數不是勝率。",
-    "generatedAt": "2026-12-10T07:52:19.815Z",
-    "modelAsOf": 1796885999999,
+    "generatedAt": "2026-12-11T00:54:50.453Z",
+    "modelAsOf": 1796947199999,
     "marketType": "USDT_M_BTC_PERPETUAL",
     "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
     "venue": "OKX",
-    "candleTs": 1796889060000,
-    "price": 48464.4,
+    "candleTs": 1796950380000,
+    "price": 47285.6,
     "market": {
-      "candleTs": 1796889060000,
-      "closedAt": 1796889119999,
-      "price": 48464.4,
-      "open": 48525.8,
-      "high": 48525.8,
-      "low": 48458,
-      "atr": 39.45714285714348,
-      "atrPct": 0.0008141469378996434,
-      "rsi": 44.55475330926676,
-      "emaFast": 48502.98570017483,
-      "emaSlow": 48508.691372992515,
-      "momentum5": -0.0010038525676568932,
-      "volumeRatio": 0.5946121834600171
+      "candleTs": 1796950380000,
+      "closedAt": 1796950439999,
+      "price": 47285.6,
+      "open": 47281.8,
+      "high": 47295.1,
+      "low": 47255.9,
+      "atr": 68.23571428571606,
+      "atrPct": 0.0014430548472625082,
+      "rsi": 81.16232464929772,
+      "emaFast": 47213.084271746906,
+      "emaSlow": 47115.108246013784,
+      "momentum5": 0.0021830081428322323,
+      "volumeRatio": 1.213123668686821
     },
-    "currentRegime": "UP",
+    "currentRegime": "RANGE",
     "mainValidated": {
       "1h": false,
       "4h": false,
@@ -97,19 +97,19 @@
     "feedWarnings": []
   },
   "run": {
-    "id": "48499366432",
+    "id": "48685682327",
     "attempt": "1",
     "event": "schedule",
-    "codeRevision": "297e61a8967045778ac547e5fcf25a304f9cd9df"
+    "codeRevision": "193062c963b691e68fb2caad77100fa655ad8f73"
   },
   "health": {
     "status": "ok",
-    "lastAttemptAt": "2026-12-10T07:52:19.815Z",
-    "lastCheckedCandleAt": "2026-12-10T07:51:59.999Z",
-    "quoteAt": "2026-12-10T07:51:59.999Z",
-    "intervalMinutes": 802.36495,
+    "lastAttemptAt": "2026-12-11T00:54:50.453Z",
+    "lastCheckedCandleAt": "2026-12-11T00:53:59.999Z",
+    "quoteAt": "2026-12-11T00:53:59.999Z",
+    "intervalMinutes": 1022.5106333333333,
     "expectedIntervalMinutes": 5,
-    "processedMinutes": 802,
+    "processedMinutes": 1021,
     "gap": null,
     "venue": "OKX",
     "indicatorContextComplete": true,
@@ -121,5 +121,5 @@
       "尚未模擬維持保證金與交易所強平"
     ]
   },
-  "durationSeconds": 4.684
+  "durationSeconds": 4.915
 }
