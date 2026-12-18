@@ -1,18 +1,18 @@
 {
   "version": 2,
   "strategyVersion": "paper-v3",
-  "lastRunAt": "2026-12-18T18:42:13.054Z",
-  "lastSuccessAt": "2026-12-18T18:42:16.216Z",
+  "lastRunAt": "2026-12-18T22:27:55.453Z",
+  "lastSuccessAt": "2026-12-18T22:27:58.953Z",
   "collector": {
     "version": 1,
-    "lastAttemptAt": "2026-12-18T18:42:13.702Z",
-    "lastSuccessAt": "2026-12-18T18:42:13.891Z",
+    "lastAttemptAt": "2026-12-18T22:27:56.230Z",
+    "lastSuccessAt": "2026-12-18T22:27:56.466Z",
     "lastError": null,
     "counts": {
       "funding": 859,
-      "openInterest": 2548,
-      "longShort": 2548,
-      "taker": 2549
+      "openInterest": 2552,
+      "longShort": 2552,
+      "taker": 2553
     },
     "sources": {
       "funding": {
@@ -39,14 +39,14 @@
   },
   "decision": {
     "ok": true,
-    "signal": "SELL",
+    "signal": "HOLD",
     "mode": "experimental-unvalidated",
-    "probabilityUp": 0.4358309438753003,
-    "confidence": 56.41690561246997,
+    "probabilityUp": 0.4627567887396098,
+    "confidence": 53.72432112603902,
     "horizonProbabilities": {
-      "1h": 0.431414240848944,
-      "4h": 0.4238281965923721,
-      "24h": 0.44704135585067445
+      "1h": 0.4620748438285607,
+      "4h": 0.4677642237192949,
+      "24h": 0.45934218496037044
     },
     "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
     "confidenceKind": "heuristic-score-not-win-probability",
@@ -56,28 +56,28 @@
       "supportingHorizons": 0,
       "agreement": 0
     },
-    "reason": "研究模式 SELL；模型原始機率均值 43.6%，不代表實際交易勝率。",
-    "generatedAt": "2026-12-18T18:42:16.216Z",
-    "modelAsOf": 1797616799999,
+    "reason": "研究模式 HOLD；模型原始機率均值 46.3%，不代表實際交易勝率。",
+    "generatedAt": "2026-12-18T22:27:58.953Z",
+    "modelAsOf": 1797631199999,
     "marketType": "USDT_M_BTC_PERPETUAL",
     "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
     "venue": "OKX",
-    "candleTs": 1797619260000,
-    "price": 45770.9,
+    "candleTs": 1797632760000,
+    "price": 45731.3,
     "market": {
-      "candleTs": 1797619260000,
-      "closedAt": 1797619319999,
-      "price": 45770.9,
-      "open": 45782.4,
-      "high": 45796.3,
-      "low": 45770.3,
-      "atr": 53.3999999999999,
-      "atrPct": 0.0011666801395646556,
-      "rsi": 37.21997300944709,
-      "emaFast": 45816.28820017711,
-      "emaSlow": 45832.70199608675,
-      "momentum5": -0.0013462033574355159,
-      "volumeRatio": 1.0982335644242565
+      "candleTs": 1797632760000,
+      "closedAt": 1797632819999,
+      "price": 45731.3,
+      "open": 45718.8,
+      "high": 45760,
+      "low": 45713.6,
+      "atr": 72.17142857142919,
+      "atrPct": 0.0015781626275970545,
+      "rsi": 35.382176822825386,
+      "emaFast": 45800.73983536756,
+      "emaSlow": 45856.4473772368,
+      "momentum5": -0.0019968225424897845,
+      "volumeRatio": 0.7379461935729253
     },
     "currentRegime": "RANGE",
     "mainValidated": {
@@ -89,19 +89,19 @@
     "feedWarnings": []
   },
   "run": {
-    "id": "50363270554",
+    "id": "50401646843",
     "attempt": "1",
     "event": "schedule",
-    "codeRevision": "5dc541fcd3e562abc82721c02f0921401fef13f5"
+    "codeRevision": "35ab9a25d2ca536fc9d8f55632738bd5001f5d57"
   },
   "health": {
     "status": "ok",
-    "lastAttemptAt": "2026-12-18T18:42:16.216Z",
-    "lastCheckedCandleAt": "2026-12-18T18:41:59.999Z",
-    "quoteAt": "2026-12-18T18:41:59.999Z",
-    "intervalMinutes": 285.2405,
+    "lastAttemptAt": "2026-12-18T22:27:58.953Z",
+    "lastCheckedCandleAt": "2026-12-18T22:26:59.999Z",
+    "quoteAt": "2026-12-18T22:26:59.999Z",
+    "intervalMinutes": 225.71228333333335,
     "expectedIntervalMinutes": 5,
-    "processedMinutes": 0,
+    "processedMinutes": 224,
     "gap": null,
     "venue": "OKX",
     "indicatorContextComplete": true,
@@ -113,5 +113,5 @@
       "尚未模擬維持保證金與交易所強平"
     ]
   },
-  "durationSeconds": 3.224
+  "durationSeconds": 3.607
 }
