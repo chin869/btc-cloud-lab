@@ -1,21 +1,21 @@
 {
   "version": 3,
   "createdAt": "2026-09-25T00:00:00.000Z",
-  "updatedAt": "2026-12-21T22:57:59.095Z",
-  "lastRunAt": "2026-12-21T22:57:59.095Z",
-  "lastSuccessAt": "2026-12-21T22:57:59.095Z",
+  "updatedAt": "2026-12-22T03:46:04.987Z",
+  "lastRunAt": "2026-12-22T03:46:04.987Z",
+  "lastSuccessAt": "2026-12-22T03:46:04.987Z",
   "lastError": null,
-  "lastProcessedCandleTs": 1797893760000,
+  "lastProcessedCandleTs": 1797911100000,
   "lastDecision": {
     "ok": true,
     "signal": "SELL",
     "mode": "experimental-unvalidated",
-    "probabilityUp": 0.43850597212302816,
-    "confidence": 56.149402787697184,
+    "probabilityUp": 0.4358308177262102,
+    "confidence": 56.41691822737898,
     "horizonProbabilities": {
-      "1h": 0.4506483439251997,
-      "4h": 0.41478896588927683,
-      "24h": 0.4502225408972558
+      "1h": 0.4402528241696505,
+      "4h": 0.41902980215662183,
+      "24h": 0.44622057618168115
     },
     "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
     "confidenceKind": "heuristic-score-not-win-probability",
@@ -25,28 +25,28 @@
       "supportingHorizons": 0,
       "agreement": 0
     },
-    "reason": "研究模式 SELL；模型原始機率均值 43.9%，不代表實際交易勝率。；訊號已保存，下一個完整分鐘開盤模擬成交，於下次執行補算。",
-    "generatedAt": "2026-12-21T22:57:59.095Z",
-    "modelAsOf": 1797890399999,
+    "reason": "研究模式 SELL；模型原始機率均值 43.6%，不代表實際交易勝率。；訊號已保存，下一個完整分鐘開盤模擬成交，於下次執行補算。",
+    "generatedAt": "2026-12-22T03:46:04.987Z",
+    "modelAsOf": 1797908399999,
     "marketType": "USDT_M_BTC_PERPETUAL",
     "marketDataSource": "OKX USDT-M perpetual",
     "venue": "OKX",
-    "candleTs": 1797893760000,
-    "price": 45117,
+    "candleTs": 1797911100000,
+    "price": 45698.7,
     "market": {
-      "candleTs": 1797893760000,
-      "closedAt": 1797893819999,
-      "price": 45117,
-      "open": 45117.4,
-      "high": 45117.4,
-      "low": 45112.4,
-      "atr": 31.014285714285506,
-      "atrPct": 0.0006874190596512514,
-      "rsi": 50.69018404907945,
-      "emaFast": 45112.28415391781,
-      "emaSlow": 45090.73135021129,
-      "momentum5": 0.0007763630717358971,
-      "volumeRatio": 0.3809744118453046
+      "candleTs": 1797911100000,
+      "closedAt": 1797911159999,
+      "price": 45698.7,
+      "open": 45694.6,
+      "high": 45698.8,
+      "low": 45666.5,
+      "atr": 44.59999999999958,
+      "atrPct": 0.000975957740592174,
+      "rsi": 53.744880046811,
+      "emaFast": 45693.32090898571,
+      "emaSlow": 45671.013986156046,
+      "momentum5": -0.0010798262660088875,
+      "volumeRatio": 0.5235188094606287
     },
     "currentRegime": "DOWN",
     "mainValidated": {
@@ -56,7 +56,7 @@
     },
     "derivativesAvailable": true,
     "feedWarnings": [],
-    "at": "2026-12-21T22:57:59.095Z",
+    "at": "2026-12-22T03:46:04.987Z",
     "executed": "PENDING_ENTRY"
   },
   "settingsSnapshot": {
@@ -83,10 +83,10 @@
     "experimentalTrading": true
   },
   "account": {
-    "cash": 466.56528357135005,
+    "cash": 466.06848087243213,
     "qty": 0,
     "avgEntry": 0,
-    "realizedPnl": -33.434716428649985,
+    "realizedPnl": -33.931519127567924,
     "positionSide": null,
     "leverage": 1,
     "marginUsed": 0,
@@ -96,10 +96,235 @@
     "entryFee": 0,
     "riskAmount": 0,
     "positionOpenedAt": null,
-    "lastExitAt": "2026-12-21T16:10:59.999Z",
+    "lastExitAt": "2026-12-21T23:50:59.999Z",
     "highestPrice": 0,
     "lowestPrice": 0,
     "trades": [
+      {
+        "id": "paper-v3:OKX:1797893760000:close",
+        "positionId": "paper-v3:OKX:1797893760000",
+        "ts": "2026-12-21T23:50:59.999Z",
+        "recordedAt": "2026-12-22T03:46:04.987Z",
+        "candleTs": 1797897000000,
+        "side": "CLOSE_SHORT",
+        "qty": 0.005171969087962143,
+        "fill": 45088.532999999996,
+        "quotePrice": 45066,
+        "fee": 0.23319649889756097,
+        "entryFee": 0.2331660587562969,
+        "fundingPaid": 0,
+        "grossPnl": -0.030440141264079762,
+        "realized": -0.4968026989179376,
+        "leverage": 2,
+        "mode": "experimental-unvalidated",
+        "entryContext": {
+          "ok": true,
+          "signal": "SELL",
+          "mode": "experimental-unvalidated",
+          "probabilityUp": 0.43850597212302816,
+          "confidence": 56.149402787697184,
+          "horizonProbabilities": {
+            "1h": 0.4506483439251997,
+            "4h": 0.41478896588927683,
+            "24h": 0.4502225408972558
+          },
+          "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
+          "confidenceKind": "heuristic-score-not-win-probability",
+          "evidence": {
+            "validatedVotes": [],
+            "supportingVotes": 0,
+            "supportingHorizons": 0,
+            "agreement": 0
+          },
+          "reason": "研究模式 SELL；模型原始機率均值 43.9%，不代表實際交易勝率。",
+          "generatedAt": "2026-12-21T22:57:59.095Z",
+          "modelAsOf": 1797890399999,
+          "marketType": "USDT_M_BTC_PERPETUAL",
+          "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
+          "venue": "OKX",
+          "candleTs": 1797893760000,
+          "price": 45117,
+          "market": {
+            "candleTs": 1797893760000,
+            "closedAt": 1797893819999,
+            "price": 45117,
+            "open": 45117.4,
+            "high": 45117.4,
+            "low": 45112.4,
+            "atr": 31.014285714285506,
+            "atrPct": 0.0006874190596512514,
+            "rsi": 50.69018404907945,
+            "emaFast": 45112.28415391781,
+            "emaSlow": 45090.73135021129,
+            "momentum5": 0.0007763630717358971,
+            "volumeRatio": 0.3809744118453046
+          },
+          "currentRegime": "DOWN",
+          "mainValidated": {
+            "1h": false,
+            "4h": false,
+            "24h": false
+          },
+          "derivativesAvailable": true,
+          "feedWarnings": [],
+          "signalCreatedAt": "2026-12-21T22:57:59.095Z",
+          "run": {
+            "id": "50919882797",
+            "attempt": "1",
+            "event": "schedule",
+            "codeRevision": "a5a6245359b90f38250a115c5cdbff641e452320"
+          },
+          "plan": {
+            "side": "SHORT",
+            "leverage": 2,
+            "notional": 233.16605875629688,
+            "qty": 0.005171969087962143,
+            "entryPrice": 45082.6474,
+            "riskAmount": 3.050100881715847,
+            "riskPct": 0.006537350696924296,
+            "stopPct": 0.004,
+            "takePct": 0.008,
+            "entryFee": 0.2331660587562969,
+            "estimatedStopLoss": 1.5170954276299646,
+            "estimatedTakeProfit": 1.2850956654995807,
+            "netRewardRisk": 0.8470763553135097,
+            "riskNote": "含設定手續費與滑價的估計；跳價及資金費可能使損失超過預算",
+            "marginUsed": 116.58302937814844,
+            "stopPrice": 45262.977989600004,
+            "takeProfitPrice": 44721.9862208
+          }
+        },
+        "exitContext": {
+          "reason": "1m indicators deteriorated",
+          "executionAssumption": "closed candle decision",
+          "ambiguous": false,
+          "run": {
+            "id": "50965963484",
+            "attempt": "1",
+            "event": "schedule",
+            "codeRevision": "edd7290e4a87fb0003557ad3a735124ea319b7d4"
+          }
+        },
+        "reason": "1m indicators deteriorated",
+        "venue": "OKX",
+        "strategyVersion": "paper-v3",
+        "execution": "delayed-paper-replay",
+        "marketType": "USDT_M_PERPETUAL",
+        "source": "AUTO-CLOUD-USDT-M-1M",
+        "slippageRate": 0.0005
+      },
+      {
+        "id": "paper-v3:OKX:1797893760000:open",
+        "positionId": "paper-v3:OKX:1797893760000",
+        "ts": "2026-12-21T22:58:00.000Z",
+        "recordedAt": "2026-12-22T03:46:04.987Z",
+        "candleTs": 1797893880000,
+        "side": "OPEN_SHORT",
+        "leverage": 2,
+        "notional": 233.16605875629688,
+        "qty": 0.005171969087962143,
+        "entryPrice": 45082.6474,
+        "riskAmount": 3.050100881715847,
+        "riskPct": 0.006537350696924296,
+        "stopPct": 0.004,
+        "takePct": 0.008,
+        "entryFee": 0.2331660587562969,
+        "estimatedStopLoss": 1.5170954276299646,
+        "estimatedTakeProfit": 1.2850956654995807,
+        "netRewardRisk": 0.8470763553135097,
+        "riskNote": "含設定手續費與滑價的估計；跳價及資金費可能使損失超過預算",
+        "marginUsed": 116.58302937814844,
+        "stopPrice": 45262.977989600004,
+        "takeProfitPrice": 44721.9862208,
+        "fill": 45082.6474,
+        "quotePrice": 45105.2,
+        "fee": 0.2331660587562969,
+        "realized": 0,
+        "mode": "experimental-unvalidated",
+        "entryContext": {
+          "ok": true,
+          "signal": "SELL",
+          "mode": "experimental-unvalidated",
+          "probabilityUp": 0.43850597212302816,
+          "confidence": 56.149402787697184,
+          "horizonProbabilities": {
+            "1h": 0.4506483439251997,
+            "4h": 0.41478896588927683,
+            "24h": 0.4502225408972558
+          },
+          "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
+          "confidenceKind": "heuristic-score-not-win-probability",
+          "evidence": {
+            "validatedVotes": [],
+            "supportingVotes": 0,
+            "supportingHorizons": 0,
+            "agreement": 0
+          },
+          "reason": "研究模式 SELL；模型原始機率均值 43.9%，不代表實際交易勝率。",
+          "generatedAt": "2026-12-21T22:57:59.095Z",
+          "modelAsOf": 1797890399999,
+          "marketType": "USDT_M_BTC_PERPETUAL",
+          "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
+          "venue": "OKX",
+          "candleTs": 1797893760000,
+          "price": 45117,
+          "market": {
+            "candleTs": 1797893760000,
+            "closedAt": 1797893819999,
+            "price": 45117,
+            "open": 45117.4,
+            "high": 45117.4,
+            "low": 45112.4,
+            "atr": 31.014285714285506,
+            "atrPct": 0.0006874190596512514,
+            "rsi": 50.69018404907945,
+            "emaFast": 45112.28415391781,
+            "emaSlow": 45090.73135021129,
+            "momentum5": 0.0007763630717358971,
+            "volumeRatio": 0.3809744118453046
+          },
+          "currentRegime": "DOWN",
+          "mainValidated": {
+            "1h": false,
+            "4h": false,
+            "24h": false
+          },
+          "derivativesAvailable": true,
+          "feedWarnings": [],
+          "signalCreatedAt": "2026-12-21T22:57:59.095Z",
+          "run": {
+            "id": "50919882797",
+            "attempt": "1",
+            "event": "schedule",
+            "codeRevision": "a5a6245359b90f38250a115c5cdbff641e452320"
+          },
+          "plan": {
+            "side": "SHORT",
+            "leverage": 2,
+            "notional": 233.16605875629688,
+            "qty": 0.005171969087962143,
+            "entryPrice": 45082.6474,
+            "riskAmount": 3.050100881715847,
+            "riskPct": 0.006537350696924296,
+            "stopPct": 0.004,
+            "takePct": 0.008,
+            "entryFee": 0.2331660587562969,
+            "estimatedStopLoss": 1.5170954276299646,
+            "estimatedTakeProfit": 1.2850956654995807,
+            "netRewardRisk": 0.8470763553135097,
+            "riskNote": "含設定手續費與滑價的估計；跳價及資金費可能使損失超過預算",
+            "marginUsed": 116.58302937814844,
+            "stopPrice": 45262.977989600004,
+            "takeProfitPrice": 44721.9862208
+          }
+        },
+        "venue": "OKX",
+        "strategyVersion": "paper-v3",
+        "marketType": "USDT_M_PERPETUAL",
+        "source": "AUTO-CLOUD-USDT-M-1M",
+        "execution": "pre-recorded signal, next complete minute open",
+        "reason": "研究模式 SELL；模型原始機率均值 43.9%，不代表實際交易勝率。"
+      },
       {
         "id": "paper-v3:OKX:1797868920000:close",
         "positionId": "paper-v3:OKX:1797868920000",
@@ -11701,2022 +11926,6 @@
       }
     ],
     "equityHistory": [
-      {
-        "ts": 1796626140000,
-        "equity": 481.0976625711585,
-        "price": 48272.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626200000,
-        "equity": 481.0976625711585,
-        "price": 48177.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626260000,
-        "equity": 481.0976625711585,
-        "price": 48196.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626320000,
-        "equity": 481.0976625711585,
-        "price": 48200.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626380000,
-        "equity": 481.0976625711585,
-        "price": 48210.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626440000,
-        "equity": 481.0976625711585,
-        "price": 48160,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626500000,
-        "equity": 481.0976625711585,
-        "price": 48088.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626560000,
-        "equity": 481.0976625711585,
-        "price": 48017.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626620000,
-        "equity": 481.0976625711585,
-        "price": 48047.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626680000,
-        "equity": 481.0976625711585,
-        "price": 48055.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626740000,
-        "equity": 481.0976625711585,
-        "price": 48089.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626800000,
-        "equity": 481.0976625711585,
-        "price": 48170.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626860000,
-        "equity": 481.0976625711585,
-        "price": 48152.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626920000,
-        "equity": 481.0976625711585,
-        "price": 48220,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796626980000,
-        "equity": 481.0976625711585,
-        "price": 48211.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627040000,
-        "equity": 481.0976625711585,
-        "price": 48266.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627100000,
-        "equity": 481.0976625711585,
-        "price": 48315.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627160000,
-        "equity": 481.0976625711585,
-        "price": 48305.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627220000,
-        "equity": 481.0976625711585,
-        "price": 48249.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627280000,
-        "equity": 481.0976625711585,
-        "price": 48147.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627340000,
-        "equity": 481.0976625711585,
-        "price": 48140.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627400000,
-        "equity": 481.0976625711585,
-        "price": 48225.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627460000,
-        "equity": 481.0976625711585,
-        "price": 48199.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627520000,
-        "equity": 481.0976625711585,
-        "price": 48148.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627580000,
-        "equity": 481.0976625711585,
-        "price": 48085.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627640000,
-        "equity": 481.0976625711585,
-        "price": 48050.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627700000,
-        "equity": 481.0976625711585,
-        "price": 48039.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627760000,
-        "equity": 481.0976625711585,
-        "price": 48117.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627820000,
-        "equity": 481.0976625711585,
-        "price": 47981.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627880000,
-        "equity": 481.0976625711585,
-        "price": 48022,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796627940000,
-        "equity": 481.0976625711585,
-        "price": 48079.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628000000,
-        "equity": 481.0976625711585,
-        "price": 48060.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628060000,
-        "equity": 481.0976625711585,
-        "price": 48059.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628120000,
-        "equity": 481.0976625711585,
-        "price": 48080.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628180000,
-        "equity": 481.0976625711585,
-        "price": 48031.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628240000,
-        "equity": 481.0976625711585,
-        "price": 48011.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628300000,
-        "equity": 481.0976625711585,
-        "price": 48087.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628360000,
-        "equity": 481.0976625711585,
-        "price": 48106.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628420000,
-        "equity": 481.0976625711585,
-        "price": 48170,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628480000,
-        "equity": 481.0976625711585,
-        "price": 48145.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628540000,
-        "equity": 481.0976625711585,
-        "price": 48196.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628600000,
-        "equity": 481.0976625711585,
-        "price": 48157.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628660000,
-        "equity": 481.0976625711585,
-        "price": 48111,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628720000,
-        "equity": 481.0976625711585,
-        "price": 48112.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628780000,
-        "equity": 481.0976625711585,
-        "price": 48102.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628840000,
-        "equity": 481.0976625711585,
-        "price": 48104.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628900000,
-        "equity": 481.0976625711585,
-        "price": 48168.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796628960000,
-        "equity": 481.0976625711585,
-        "price": 48196.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629020000,
-        "equity": 481.0976625711585,
-        "price": 48218.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629080000,
-        "equity": 481.0976625711585,
-        "price": 48131.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629140000,
-        "equity": 481.0976625711585,
-        "price": 48143.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629200000,
-        "equity": 481.0976625711585,
-        "price": 48077.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629260000,
-        "equity": 481.0976625711585,
-        "price": 47757.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629320000,
-        "equity": 481.0976625711585,
-        "price": 47739.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629380000,
-        "equity": 481.0976625711585,
-        "price": 47804.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629440000,
-        "equity": 481.0976625711585,
-        "price": 47736.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629500000,
-        "equity": 481.0976625711585,
-        "price": 47845.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629560000,
-        "equity": 481.0976625711585,
-        "price": 47868.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629620000,
-        "equity": 481.0976625711585,
-        "price": 47780.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629680000,
-        "equity": 481.0976625711585,
-        "price": 47826.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629740000,
-        "equity": 481.0976625711585,
-        "price": 47842.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629800000,
-        "equity": 481.0976625711585,
-        "price": 47889.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629860000,
-        "equity": 481.0976625711585,
-        "price": 47858.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629920000,
-        "equity": 481.0976625711585,
-        "price": 47856.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796629980000,
-        "equity": 481.0976625711585,
-        "price": 47863.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630040000,
-        "equity": 481.0976625711585,
-        "price": 47885.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630100000,
-        "equity": 481.0976625711585,
-        "price": 47901.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630160000,
-        "equity": 481.0976625711585,
-        "price": 47871.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630220000,
-        "equity": 481.0976625711585,
-        "price": 47869.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630280000,
-        "equity": 481.0976625711585,
-        "price": 47851.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630340000,
-        "equity": 481.0976625711585,
-        "price": 47844.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630400000,
-        "equity": 481.0976625711585,
-        "price": 48067.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630460000,
-        "equity": 481.0976625711585,
-        "price": 48038,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630520000,
-        "equity": 481.0976625711585,
-        "price": 47999,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630580000,
-        "equity": 481.0976625711585,
-        "price": 47999.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630640000,
-        "equity": 481.0976625711585,
-        "price": 48049.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630700000,
-        "equity": 481.0976625711585,
-        "price": 48045.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630760000,
-        "equity": 481.0976625711585,
-        "price": 48000.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630820000,
-        "equity": 481.0976625711585,
-        "price": 48073.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630880000,
-        "equity": 481.0976625711585,
-        "price": 48100.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796630940000,
-        "equity": 481.0976625711585,
-        "price": 48061.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631000000,
-        "equity": 481.0976625711585,
-        "price": 48095,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631060000,
-        "equity": 481.0976625711585,
-        "price": 48076.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631120000,
-        "equity": 481.0976625711585,
-        "price": 48093.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631180000,
-        "equity": 481.0976625711585,
-        "price": 48113.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631240000,
-        "equity": 481.0976625711585,
-        "price": 48128.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631300000,
-        "equity": 481.0976625711585,
-        "price": 48109.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631360000,
-        "equity": 481.0976625711585,
-        "price": 48066,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631420000,
-        "equity": 481.0976625711585,
-        "price": 48130.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631480000,
-        "equity": 481.0976625711585,
-        "price": 48100,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631540000,
-        "equity": 481.0976625711585,
-        "price": 48067.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631600000,
-        "equity": 481.0976625711585,
-        "price": 48043.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631660000,
-        "equity": 481.0976625711585,
-        "price": 48100.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631720000,
-        "equity": 481.0976625711585,
-        "price": 48121.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631780000,
-        "equity": 481.0976625711585,
-        "price": 48081.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631840000,
-        "equity": 481.0976625711585,
-        "price": 48104.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631900000,
-        "equity": 481.0976625711585,
-        "price": 48110.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796631960000,
-        "equity": 481.0976625711585,
-        "price": 48154.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632020000,
-        "equity": 481.0976625711585,
-        "price": 48153.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632080000,
-        "equity": 481.0976625711585,
-        "price": 48203.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632140000,
-        "equity": 481.0976625711585,
-        "price": 48277,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632200000,
-        "equity": 481.0976625711585,
-        "price": 48472,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632260000,
-        "equity": 481.0976625711585,
-        "price": 48403.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632320000,
-        "equity": 481.0976625711585,
-        "price": 48451.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632380000,
-        "equity": 481.0976625711585,
-        "price": 48446.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632440000,
-        "equity": 481.0976625711585,
-        "price": 48538,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632500000,
-        "equity": 481.0976625711585,
-        "price": 48533.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632560000,
-        "equity": 481.0976625711585,
-        "price": 48622.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632620000,
-        "equity": 481.0976625711585,
-        "price": 48434.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632680000,
-        "equity": 481.0976625711585,
-        "price": 48384,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632740000,
-        "equity": 481.0976625711585,
-        "price": 48415.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632800000,
-        "equity": 481.0976625711585,
-        "price": 48360,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632860000,
-        "equity": 481.0976625711585,
-        "price": 48314.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632920000,
-        "equity": 481.0976625711585,
-        "price": 48351.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796632980000,
-        "equity": 481.0976625711585,
-        "price": 48425,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633040000,
-        "equity": 481.0976625711585,
-        "price": 48386.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633100000,
-        "equity": 481.0976625711585,
-        "price": 48401.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633160000,
-        "equity": 481.0976625711585,
-        "price": 48412.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633220000,
-        "equity": 481.0976625711585,
-        "price": 48394.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633280000,
-        "equity": 481.0976625711585,
-        "price": 48391.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633340000,
-        "equity": 481.0976625711585,
-        "price": 48338.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633400000,
-        "equity": 481.0976625711585,
-        "price": 48403.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633460000,
-        "equity": 481.0976625711585,
-        "price": 48436.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633520000,
-        "equity": 481.0976625711585,
-        "price": 48352,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633580000,
-        "equity": 481.0976625711585,
-        "price": 48361.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633640000,
-        "equity": 481.0976625711585,
-        "price": 48426.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633700000,
-        "equity": 481.0976625711585,
-        "price": 48483,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633760000,
-        "equity": 481.0976625711585,
-        "price": 48537.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633820000,
-        "equity": 481.0976625711585,
-        "price": 48532,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633880000,
-        "equity": 481.0976625711585,
-        "price": 48567,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796633940000,
-        "equity": 481.0976625711585,
-        "price": 48547,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634000000,
-        "equity": 481.0976625711585,
-        "price": 48510.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634060000,
-        "equity": 481.0976625711585,
-        "price": 48583,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634120000,
-        "equity": 481.0976625711585,
-        "price": 48584.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634240000,
-        "equity": 480.18983754371516,
-        "price": 48544.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634300000,
-        "equity": 479.4995552032152,
-        "price": 48471.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634360000,
-        "equity": 479.4995552032152,
-        "price": 48506.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634420000,
-        "equity": 479.4995552032152,
-        "price": 48541.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634480000,
-        "equity": 479.4995552032152,
-        "price": 48502.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634540000,
-        "equity": 479.4995552032152,
-        "price": 48521.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634600000,
-        "equity": 479.4995552032152,
-        "price": 48572.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634660000,
-        "equity": 479.4995552032152,
-        "price": 48475.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634720000,
-        "equity": 479.4995552032152,
-        "price": 48465.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634780000,
-        "equity": 479.4995552032152,
-        "price": 48592.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634840000,
-        "equity": 479.4995552032152,
-        "price": 48627.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634900000,
-        "equity": 479.4995552032152,
-        "price": 48597.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796634960000,
-        "equity": 479.4995552032152,
-        "price": 48633.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635020000,
-        "equity": 479.4995552032152,
-        "price": 48637.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635080000,
-        "equity": 479.4995552032152,
-        "price": 48667.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635140000,
-        "equity": 479.4995552032152,
-        "price": 48549,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635200000,
-        "equity": 479.4995552032152,
-        "price": 48496.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635260000,
-        "equity": 479.4995552032152,
-        "price": 48468.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635320000,
-        "equity": 479.4995552032152,
-        "price": 48450.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635380000,
-        "equity": 479.4995552032152,
-        "price": 48493.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635440000,
-        "equity": 479.4995552032152,
-        "price": 48446.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635500000,
-        "equity": 479.4995552032152,
-        "price": 48398,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635560000,
-        "equity": 479.4995552032152,
-        "price": 48433.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635620000,
-        "equity": 479.4995552032152,
-        "price": 48407,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635680000,
-        "equity": 479.4995552032152,
-        "price": 48382.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635740000,
-        "equity": 479.4995552032152,
-        "price": 48361.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635800000,
-        "equity": 479.4995552032152,
-        "price": 48427.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635860000,
-        "equity": 479.4995552032152,
-        "price": 48382.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635920000,
-        "equity": 479.4995552032152,
-        "price": 48348.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796635980000,
-        "equity": 479.4995552032152,
-        "price": 48320.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636040000,
-        "equity": 479.4995552032152,
-        "price": 48326,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636100000,
-        "equity": 479.4995552032152,
-        "price": 48318.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636160000,
-        "equity": 479.4995552032152,
-        "price": 48279.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636220000,
-        "equity": 479.4995552032152,
-        "price": 48292.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636280000,
-        "equity": 479.4995552032152,
-        "price": 48249.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636340000,
-        "equity": 479.4995552032152,
-        "price": 48286.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636400000,
-        "equity": 479.4995552032152,
-        "price": 48199.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636460000,
-        "equity": 479.4995552032152,
-        "price": 48170.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636520000,
-        "equity": 479.4995552032152,
-        "price": 48188.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636580000,
-        "equity": 479.4995552032152,
-        "price": 48174.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636640000,
-        "equity": 479.4995552032152,
-        "price": 48117.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636700000,
-        "equity": 479.4995552032152,
-        "price": 48189.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636760000,
-        "equity": 479.4995552032152,
-        "price": 48212.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636820000,
-        "equity": 479.4995552032152,
-        "price": 48187.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636880000,
-        "equity": 479.4995552032152,
-        "price": 48153,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796636940000,
-        "equity": 479.4995552032152,
-        "price": 48165.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637000000,
-        "equity": 479.4995552032152,
-        "price": 48184.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637060000,
-        "equity": 479.4995552032152,
-        "price": 48201,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637120000,
-        "equity": 479.4995552032152,
-        "price": 48136.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637180000,
-        "equity": 479.4995552032152,
-        "price": 48146.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637240000,
-        "equity": 479.4995552032152,
-        "price": 48143.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637300000,
-        "equity": 479.4995552032152,
-        "price": 48103.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637360000,
-        "equity": 479.4995552032152,
-        "price": 48067.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637420000,
-        "equity": 479.4995552032152,
-        "price": 48062.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637480000,
-        "equity": 479.4995552032152,
-        "price": 48086.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637540000,
-        "equity": 479.4995552032152,
-        "price": 48067.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637600000,
-        "equity": 479.4995552032152,
-        "price": 48096.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637660000,
-        "equity": 479.4995552032152,
-        "price": 48060.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637720000,
-        "equity": 479.4995552032152,
-        "price": 47919.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637780000,
-        "equity": 479.4995552032152,
-        "price": 47932.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637840000,
-        "equity": 479.4995552032152,
-        "price": 47976.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637900000,
-        "equity": 479.4995552032152,
-        "price": 47968.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796637960000,
-        "equity": 479.4995552032152,
-        "price": 47952.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638020000,
-        "equity": 479.4995552032152,
-        "price": 47940,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638080000,
-        "equity": 479.4995552032152,
-        "price": 47988,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638140000,
-        "equity": 479.4995552032152,
-        "price": 47951.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638200000,
-        "equity": 479.4995552032152,
-        "price": 47940.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638260000,
-        "equity": 479.4995552032152,
-        "price": 47951.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638320000,
-        "equity": 479.4995552032152,
-        "price": 47950,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638380000,
-        "equity": 479.4995552032152,
-        "price": 47950,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638440000,
-        "equity": 479.4995552032152,
-        "price": 47944.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638500000,
-        "equity": 479.4995552032152,
-        "price": 47949.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638560000,
-        "equity": 479.4995552032152,
-        "price": 47947.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638620000,
-        "equity": 479.4995552032152,
-        "price": 47907,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638680000,
-        "equity": 479.4995552032152,
-        "price": 47914.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638740000,
-        "equity": 479.4995552032152,
-        "price": 47901,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638800000,
-        "equity": 479.4995552032152,
-        "price": 47929.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638860000,
-        "equity": 479.4995552032152,
-        "price": 47975.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638920000,
-        "equity": 479.4995552032152,
-        "price": 48042,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796638980000,
-        "equity": 479.4995552032152,
-        "price": 48026.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639040000,
-        "equity": 479.4995552032152,
-        "price": 47984.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639100000,
-        "equity": 479.4995552032152,
-        "price": 47950,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639160000,
-        "equity": 479.4995552032152,
-        "price": 47938.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639220000,
-        "equity": 479.4995552032152,
-        "price": 47915.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639280000,
-        "equity": 479.4995552032152,
-        "price": 47841.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639340000,
-        "equity": 479.4995552032152,
-        "price": 47887.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639400000,
-        "equity": 479.4995552032152,
-        "price": 47850.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639460000,
-        "equity": 479.4995552032152,
-        "price": 47813.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639520000,
-        "equity": 479.4995552032152,
-        "price": 47823.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639580000,
-        "equity": 479.4995552032152,
-        "price": 47788.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639640000,
-        "equity": 479.4995552032152,
-        "price": 47693.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639700000,
-        "equity": 479.4995552032152,
-        "price": 47568.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639760000,
-        "equity": 479.4995552032152,
-        "price": 47656.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639820000,
-        "equity": 479.4995552032152,
-        "price": 47651.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639880000,
-        "equity": 479.4995552032152,
-        "price": 47584.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796639940000,
-        "equity": 479.4995552032152,
-        "price": 47642.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640000000,
-        "equity": 479.4995552032152,
-        "price": 47705.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640060000,
-        "equity": 479.4995552032152,
-        "price": 47720.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640120000,
-        "equity": 479.4995552032152,
-        "price": 47706.5,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640180000,
-        "equity": 479.4995552032152,
-        "price": 47628.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640240000,
-        "equity": 479.4995552032152,
-        "price": 47601,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640300000,
-        "equity": 479.4995552032152,
-        "price": 47570.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640360000,
-        "equity": 479.4995552032152,
-        "price": 47564.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640420000,
-        "equity": 479.4995552032152,
-        "price": 47628.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640480000,
-        "equity": 479.4995552032152,
-        "price": 47650.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640540000,
-        "equity": 479.4995552032152,
-        "price": 47600.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640600000,
-        "equity": 479.4995552032152,
-        "price": 47667.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640660000,
-        "equity": 479.4995552032152,
-        "price": 47670,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640720000,
-        "equity": 479.4995552032152,
-        "price": 47660.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640780000,
-        "equity": 479.4995552032152,
-        "price": 47668.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640840000,
-        "equity": 479.4995552032152,
-        "price": 47625.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640900000,
-        "equity": 479.4995552032152,
-        "price": 47630.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796640960000,
-        "equity": 479.4995552032152,
-        "price": 47642.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641020000,
-        "equity": 479.4995552032152,
-        "price": 47589.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641080000,
-        "equity": 479.4995552032152,
-        "price": 47586.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641140000,
-        "equity": 479.4995552032152,
-        "price": 47589.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641200000,
-        "equity": 479.4995552032152,
-        "price": 47450.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641260000,
-        "equity": 479.4995552032152,
-        "price": 47493.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641320000,
-        "equity": 479.4995552032152,
-        "price": 47539,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641380000,
-        "equity": 479.4995552032152,
-        "price": 47520,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641440000,
-        "equity": 479.4995552032152,
-        "price": 47604.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641500000,
-        "equity": 479.4995552032152,
-        "price": 47685.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641560000,
-        "equity": 479.4995552032152,
-        "price": 47654.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641620000,
-        "equity": 479.4995552032152,
-        "price": 47676.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641680000,
-        "equity": 479.4995552032152,
-        "price": 47599.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641740000,
-        "equity": 479.4995552032152,
-        "price": 47600.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641800000,
-        "equity": 479.4995552032152,
-        "price": 47594.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641860000,
-        "equity": 479.4995552032152,
-        "price": 47641.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641920000,
-        "equity": 479.4995552032152,
-        "price": 47669.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796641980000,
-        "equity": 479.4995552032152,
-        "price": 47649.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642040000,
-        "equity": 479.4995552032152,
-        "price": 47648.2,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642100000,
-        "equity": 479.4995552032152,
-        "price": 47607,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642160000,
-        "equity": 479.4995552032152,
-        "price": 47607.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642220000,
-        "equity": 479.4995552032152,
-        "price": 47666.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642280000,
-        "equity": 479.4995552032152,
-        "price": 47653.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642340000,
-        "equity": 479.4995552032152,
-        "price": 47628.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642400000,
-        "equity": 479.4995552032152,
-        "price": 47592.4,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642460000,
-        "equity": 479.4995552032152,
-        "price": 47594.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642520000,
-        "equity": 479.4995552032152,
-        "price": 47592.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642580000,
-        "equity": 479.4995552032152,
-        "price": 47602.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642640000,
-        "equity": 479.4995552032152,
-        "price": 47622.7,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642700000,
-        "equity": 479.4995552032152,
-        "price": 47723,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642760000,
-        "equity": 479.4995552032152,
-        "price": 47707.3,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642820000,
-        "equity": 479.4995552032152,
-        "price": 47718.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642880000,
-        "equity": 479.4995552032152,
-        "price": 47733.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796642940000,
-        "equity": 479.4995552032152,
-        "price": 47691.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643000000,
-        "equity": 479.4995552032152,
-        "price": 47703.6,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643060000,
-        "equity": 479.4995552032152,
-        "price": 47778.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643120000,
-        "equity": 479.4995552032152,
-        "price": 47759.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643180000,
-        "equity": 479.4995552032152,
-        "price": 47712.1,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643240000,
-        "equity": 479.4995552032152,
-        "price": 47596,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643300000,
-        "equity": 479.4995552032152,
-        "price": 47627,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643360000,
-        "equity": 479.4995552032152,
-        "price": 47637.8,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
-      {
-        "ts": 1796643420000,
-        "equity": 479.4995552032152,
-        "price": 47679.9,
-        "strategyVersion": "paper-v3",
-        "valuation": "mark-to-market before hypothetical exit costs"
-      },
       {
         "ts": 1796643480000,
         "equity": 479.4995552032152,
@@ -81700,6 +79909,2022 @@
         "price": 45117,
         "strategyVersion": "paper-v3",
         "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797893880000,
+        "equity": 466.30339963703597,
+        "price": 45088.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797893940000,
+        "equity": 466.2418532048892,
+        "price": 45100.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894000000,
+        "equity": 466.73887943424234,
+        "price": 45004,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894060000,
+        "equity": 466.5299318830887,
+        "price": 45044.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894120000,
+        "equity": 466.55837771307245,
+        "price": 45038.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894180000,
+        "equity": 466.6675062608285,
+        "price": 45017.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894240000,
+        "equity": 466.8769710088909,
+        "price": 44977.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894300000,
+        "equity": 466.8769710088909,
+        "price": 44977.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894360000,
+        "equity": 466.8526627541775,
+        "price": 44982,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894420000,
+        "equity": 466.8154245767442,
+        "price": 44989.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894480000,
+        "equity": 466.7073304228058,
+        "price": 45010.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894540000,
+        "equity": 466.75025776623585,
+        "price": 45001.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894600000,
+        "equity": 466.83404366546085,
+        "price": 44985.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894660000,
+        "equity": 466.6049254348641,
+        "price": 45029.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894720000,
+        "equity": 466.74353420642154,
+        "price": 45003.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894780000,
+        "equity": 466.82318253037613,
+        "price": 44987.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894840000,
+        "equity": 466.84852517890715,
+        "price": 44982.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894900000,
+        "equity": 466.60440823795534,
+        "price": 45030,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797894960000,
+        "equity": 466.3354658453813,
+        "price": 45082,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895020000,
+        "equity": 466.5506197594405,
+        "price": 45040.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895080000,
+        "equity": 466.54958536562293,
+        "price": 45040.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895140000,
+        "equity": 466.56354968216044,
+        "price": 45037.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895200000,
+        "equity": 466.6525075504734,
+        "price": 45020.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895260000,
+        "equity": 466.6556107319262,
+        "price": 45020.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895320000,
+        "equity": 466.6095802070433,
+        "price": 45029,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895380000,
+        "equity": 466.64216361229745,
+        "price": 45022.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895440000,
+        "equity": 466.843870406728,
+        "price": 44983.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895500000,
+        "equity": 466.90334805123956,
+        "price": 44972.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895560000,
+        "equity": 467.1262599189307,
+        "price": 44929.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895620000,
+        "equity": 467.13970703855944,
+        "price": 44926.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895680000,
+        "equity": 467.13970703855944,
+        "price": 44926.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895740000,
+        "equity": 467.2540075554034,
+        "price": 44904.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895800000,
+        "equity": 467.50691684380473,
+        "price": 44855.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895860000,
+        "equity": 467.53329388615333,
+        "price": 44850.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895920000,
+        "equity": 467.37865201042325,
+        "price": 44880.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797895980000,
+        "equity": 467.5234671448862,
+        "price": 44852.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896040000,
+        "equity": 467.1950471078006,
+        "price": 44915.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896100000,
+        "equity": 467.0326472784386,
+        "price": 44947.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896160000,
+        "equity": 467.00161546391087,
+        "price": 44953.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896220000,
+        "equity": 467.0098906144516,
+        "price": 44951.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896280000,
+        "equity": 467.12470832820435,
+        "price": 44929.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896340000,
+        "equity": 466.9664460741127,
+        "price": 44960,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896400000,
+        "equity": 466.86559267689745,
+        "price": 44979.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896460000,
+        "equity": 467.0155797804483,
+        "price": 44950.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896520000,
+        "equity": 467.01506258353953,
+        "price": 44950.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896580000,
+        "equity": 466.83507805927843,
+        "price": 44985.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896640000,
+        "equity": 466.922484336865,
+        "price": 44968.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896700000,
+        "equity": 466.7730144302229,
+        "price": 44997.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896760000,
+        "equity": 466.7135367857113,
+        "price": 45008.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896820000,
+        "equity": 466.86352388926224,
+        "price": 44979.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896880000,
+        "equity": 466.6514731566558,
+        "price": 45020.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797896940000,
+        "equity": 466.6209585390368,
+        "price": 45026.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897000000,
+        "equity": 466.06848087243213,
+        "price": 45066,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897060000,
+        "equity": 466.06848087243213,
+        "price": 45052.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897120000,
+        "equity": 466.06848087243213,
+        "price": 45057,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897180000,
+        "equity": 466.06848087243213,
+        "price": 45037.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897240000,
+        "equity": 466.06848087243213,
+        "price": 45036.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897300000,
+        "equity": 466.06848087243213,
+        "price": 45038.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897360000,
+        "equity": 466.06848087243213,
+        "price": 45042.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897420000,
+        "equity": 466.06848087243213,
+        "price": 45031.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897480000,
+        "equity": 466.06848087243213,
+        "price": 45000.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897540000,
+        "equity": 466.06848087243213,
+        "price": 45028.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897600000,
+        "equity": 466.06848087243213,
+        "price": 45018.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897660000,
+        "equity": 466.06848087243213,
+        "price": 44991.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897720000,
+        "equity": 466.06848087243213,
+        "price": 44980.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897780000,
+        "equity": 466.06848087243213,
+        "price": 44985.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897840000,
+        "equity": 466.06848087243213,
+        "price": 44983.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897900000,
+        "equity": 466.06848087243213,
+        "price": 44983.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797897960000,
+        "equity": 466.06848087243213,
+        "price": 44989,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898020000,
+        "equity": 466.06848087243213,
+        "price": 44983.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898080000,
+        "equity": 466.06848087243213,
+        "price": 44989.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898140000,
+        "equity": 466.06848087243213,
+        "price": 44969.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898200000,
+        "equity": 466.06848087243213,
+        "price": 44979.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898260000,
+        "equity": 466.06848087243213,
+        "price": 44979.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898320000,
+        "equity": 466.06848087243213,
+        "price": 44965.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898380000,
+        "equity": 466.06848087243213,
+        "price": 44971.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898440000,
+        "equity": 466.06848087243213,
+        "price": 44940.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898500000,
+        "equity": 466.06848087243213,
+        "price": 44971.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898560000,
+        "equity": 466.06848087243213,
+        "price": 44969.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898620000,
+        "equity": 466.06848087243213,
+        "price": 44955.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898680000,
+        "equity": 466.06848087243213,
+        "price": 44936.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898740000,
+        "equity": 466.06848087243213,
+        "price": 44968.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898800000,
+        "equity": 466.06848087243213,
+        "price": 44979.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898860000,
+        "equity": 466.06848087243213,
+        "price": 44992.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898920000,
+        "equity": 466.06848087243213,
+        "price": 44972.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797898980000,
+        "equity": 466.06848087243213,
+        "price": 44970.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899040000,
+        "equity": 466.06848087243213,
+        "price": 44989,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899100000,
+        "equity": 466.06848087243213,
+        "price": 45009.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899160000,
+        "equity": 466.06848087243213,
+        "price": 45023.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899220000,
+        "equity": 466.06848087243213,
+        "price": 45034.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899280000,
+        "equity": 466.06848087243213,
+        "price": 45036.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899340000,
+        "equity": 466.06848087243213,
+        "price": 45041.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899400000,
+        "equity": 466.06848087243213,
+        "price": 45122,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899460000,
+        "equity": 466.06848087243213,
+        "price": 45106.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899520000,
+        "equity": 466.06848087243213,
+        "price": 45138.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899580000,
+        "equity": 466.06848087243213,
+        "price": 45074.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899640000,
+        "equity": 466.06848087243213,
+        "price": 45040.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899700000,
+        "equity": 466.06848087243213,
+        "price": 45015.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899760000,
+        "equity": 466.06848087243213,
+        "price": 44997,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899820000,
+        "equity": 466.06848087243213,
+        "price": 44972.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899880000,
+        "equity": 466.06848087243213,
+        "price": 44988,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797899940000,
+        "equity": 466.06848087243213,
+        "price": 45002.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900000000,
+        "equity": 466.06848087243213,
+        "price": 44951.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900060000,
+        "equity": 466.06848087243213,
+        "price": 44979.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900120000,
+        "equity": 466.06848087243213,
+        "price": 45034.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900180000,
+        "equity": 466.06848087243213,
+        "price": 45072.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900240000,
+        "equity": 466.06848087243213,
+        "price": 45060,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900300000,
+        "equity": 466.06848087243213,
+        "price": 45009.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900360000,
+        "equity": 466.06848087243213,
+        "price": 44981.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900420000,
+        "equity": 466.06848087243213,
+        "price": 45015.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900480000,
+        "equity": 466.06848087243213,
+        "price": 45044.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900540000,
+        "equity": 466.06848087243213,
+        "price": 45055.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900600000,
+        "equity": 466.06848087243213,
+        "price": 45076.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900660000,
+        "equity": 466.06848087243213,
+        "price": 45118.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900720000,
+        "equity": 466.06848087243213,
+        "price": 45094.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900780000,
+        "equity": 466.06848087243213,
+        "price": 45077.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900840000,
+        "equity": 466.06848087243213,
+        "price": 45060.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900900000,
+        "equity": 466.06848087243213,
+        "price": 45039.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797900960000,
+        "equity": 466.06848087243213,
+        "price": 45033.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901020000,
+        "equity": 466.06848087243213,
+        "price": 45029.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901080000,
+        "equity": 466.06848087243213,
+        "price": 45035.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901140000,
+        "equity": 466.06848087243213,
+        "price": 45004.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901200000,
+        "equity": 466.06848087243213,
+        "price": 44886.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901260000,
+        "equity": 466.06848087243213,
+        "price": 44928.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901320000,
+        "equity": 466.06848087243213,
+        "price": 44901.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901380000,
+        "equity": 466.06848087243213,
+        "price": 44881.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901440000,
+        "equity": 466.06848087243213,
+        "price": 44832.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901500000,
+        "equity": 466.06848087243213,
+        "price": 44851.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901560000,
+        "equity": 466.06848087243213,
+        "price": 44840.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901620000,
+        "equity": 466.06848087243213,
+        "price": 44840.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901680000,
+        "equity": 466.06848087243213,
+        "price": 44826.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901740000,
+        "equity": 466.06848087243213,
+        "price": 44845.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901800000,
+        "equity": 466.06848087243213,
+        "price": 44831,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901860000,
+        "equity": 466.06848087243213,
+        "price": 44875.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901920000,
+        "equity": 466.06848087243213,
+        "price": 44909.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797901980000,
+        "equity": 466.06848087243213,
+        "price": 44885.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902040000,
+        "equity": 466.06848087243213,
+        "price": 44877.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902100000,
+        "equity": 466.06848087243213,
+        "price": 44949.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902160000,
+        "equity": 466.06848087243213,
+        "price": 44940.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902220000,
+        "equity": 466.06848087243213,
+        "price": 44903.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902280000,
+        "equity": 466.06848087243213,
+        "price": 44929.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902340000,
+        "equity": 466.06848087243213,
+        "price": 44929.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902400000,
+        "equity": 466.06848087243213,
+        "price": 44931.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902460000,
+        "equity": 466.06848087243213,
+        "price": 44935.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902520000,
+        "equity": 466.06848087243213,
+        "price": 44940.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902580000,
+        "equity": 466.06848087243213,
+        "price": 44892.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902640000,
+        "equity": 466.06848087243213,
+        "price": 44868.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902700000,
+        "equity": 466.06848087243213,
+        "price": 44884.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902760000,
+        "equity": 466.06848087243213,
+        "price": 44888.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902820000,
+        "equity": 466.06848087243213,
+        "price": 44904.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902880000,
+        "equity": 466.06848087243213,
+        "price": 44873.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797902940000,
+        "equity": 466.06848087243213,
+        "price": 44880,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903000000,
+        "equity": 466.06848087243213,
+        "price": 44851.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903060000,
+        "equity": 466.06848087243213,
+        "price": 44844.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903120000,
+        "equity": 466.06848087243213,
+        "price": 44810.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903180000,
+        "equity": 466.06848087243213,
+        "price": 44791.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903240000,
+        "equity": 466.06848087243213,
+        "price": 44847,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903300000,
+        "equity": 466.06848087243213,
+        "price": 44864.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903360000,
+        "equity": 466.06848087243213,
+        "price": 44812.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903420000,
+        "equity": 466.06848087243213,
+        "price": 44829.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903480000,
+        "equity": 466.06848087243213,
+        "price": 44853,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903540000,
+        "equity": 466.06848087243213,
+        "price": 44843.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903600000,
+        "equity": 466.06848087243213,
+        "price": 44850.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903660000,
+        "equity": 466.06848087243213,
+        "price": 44842.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903720000,
+        "equity": 466.06848087243213,
+        "price": 44846.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903780000,
+        "equity": 466.06848087243213,
+        "price": 44862.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903840000,
+        "equity": 466.06848087243213,
+        "price": 44831,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903900000,
+        "equity": 466.06848087243213,
+        "price": 44853.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797903960000,
+        "equity": 466.06848087243213,
+        "price": 44865.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904020000,
+        "equity": 466.06848087243213,
+        "price": 44946.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904080000,
+        "equity": 466.06848087243213,
+        "price": 45029.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904140000,
+        "equity": 466.06848087243213,
+        "price": 45061.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904200000,
+        "equity": 466.06848087243213,
+        "price": 45067.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904260000,
+        "equity": 466.06848087243213,
+        "price": 45024.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904320000,
+        "equity": 466.06848087243213,
+        "price": 45092.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904380000,
+        "equity": 466.06848087243213,
+        "price": 45115.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904440000,
+        "equity": 466.06848087243213,
+        "price": 45036.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904500000,
+        "equity": 466.06848087243213,
+        "price": 44992.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904560000,
+        "equity": 466.06848087243213,
+        "price": 44989.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904620000,
+        "equity": 466.06848087243213,
+        "price": 44965,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904680000,
+        "equity": 466.06848087243213,
+        "price": 44971,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904740000,
+        "equity": 466.06848087243213,
+        "price": 45063.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904800000,
+        "equity": 466.06848087243213,
+        "price": 45089.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904860000,
+        "equity": 466.06848087243213,
+        "price": 45107.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904920000,
+        "equity": 466.06848087243213,
+        "price": 45100.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797904980000,
+        "equity": 466.06848087243213,
+        "price": 45071.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905040000,
+        "equity": 466.06848087243213,
+        "price": 45075.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905100000,
+        "equity": 466.06848087243213,
+        "price": 45048.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905160000,
+        "equity": 466.06848087243213,
+        "price": 45043.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905220000,
+        "equity": 466.06848087243213,
+        "price": 45049.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905280000,
+        "equity": 466.06848087243213,
+        "price": 45081.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905340000,
+        "equity": 466.06848087243213,
+        "price": 45075,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905400000,
+        "equity": 466.06848087243213,
+        "price": 45037.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905460000,
+        "equity": 466.06848087243213,
+        "price": 45078,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905520000,
+        "equity": 466.06848087243213,
+        "price": 45066.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905580000,
+        "equity": 466.06848087243213,
+        "price": 45038.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905640000,
+        "equity": 466.06848087243213,
+        "price": 45032,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905700000,
+        "equity": 466.06848087243213,
+        "price": 45042.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905760000,
+        "equity": 466.06848087243213,
+        "price": 45125.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905820000,
+        "equity": 466.06848087243213,
+        "price": 45093.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905880000,
+        "equity": 466.06848087243213,
+        "price": 45115.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797905940000,
+        "equity": 466.06848087243213,
+        "price": 45098.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906000000,
+        "equity": 466.06848087243213,
+        "price": 45089.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906060000,
+        "equity": 466.06848087243213,
+        "price": 45179.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906120000,
+        "equity": 466.06848087243213,
+        "price": 45281.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906180000,
+        "equity": 466.06848087243213,
+        "price": 45277.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906240000,
+        "equity": 466.06848087243213,
+        "price": 45291.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906300000,
+        "equity": 466.06848087243213,
+        "price": 45312.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906360000,
+        "equity": 466.06848087243213,
+        "price": 45361.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906420000,
+        "equity": 466.06848087243213,
+        "price": 45349.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906480000,
+        "equity": 466.06848087243213,
+        "price": 45312.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906540000,
+        "equity": 466.06848087243213,
+        "price": 45325.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906600000,
+        "equity": 466.06848087243213,
+        "price": 45339.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906660000,
+        "equity": 466.06848087243213,
+        "price": 45313.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906720000,
+        "equity": 466.06848087243213,
+        "price": 45361,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906780000,
+        "equity": 466.06848087243213,
+        "price": 45510.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906840000,
+        "equity": 466.06848087243213,
+        "price": 45491.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906900000,
+        "equity": 466.06848087243213,
+        "price": 45434.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797906960000,
+        "equity": 466.06848087243213,
+        "price": 45444.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907020000,
+        "equity": 466.06848087243213,
+        "price": 45429.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907080000,
+        "equity": 466.06848087243213,
+        "price": 45490.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907140000,
+        "equity": 466.06848087243213,
+        "price": 45550.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907200000,
+        "equity": 466.06848087243213,
+        "price": 45533.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907260000,
+        "equity": 466.06848087243213,
+        "price": 45572.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907320000,
+        "equity": 466.06848087243213,
+        "price": 45496.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907380000,
+        "equity": 466.06848087243213,
+        "price": 45558.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907440000,
+        "equity": 466.06848087243213,
+        "price": 45530.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907500000,
+        "equity": 466.06848087243213,
+        "price": 45515.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907560000,
+        "equity": 466.06848087243213,
+        "price": 45508.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907620000,
+        "equity": 466.06848087243213,
+        "price": 45491.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907680000,
+        "equity": 466.06848087243213,
+        "price": 45457.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907740000,
+        "equity": 466.06848087243213,
+        "price": 45468.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907800000,
+        "equity": 466.06848087243213,
+        "price": 45477.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907860000,
+        "equity": 466.06848087243213,
+        "price": 45475.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907920000,
+        "equity": 466.06848087243213,
+        "price": 45469.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797907980000,
+        "equity": 466.06848087243213,
+        "price": 45457.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908040000,
+        "equity": 466.06848087243213,
+        "price": 45435,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908100000,
+        "equity": 466.06848087243213,
+        "price": 45431.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908160000,
+        "equity": 466.06848087243213,
+        "price": 45432.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908220000,
+        "equity": 466.06848087243213,
+        "price": 45438.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908280000,
+        "equity": 466.06848087243213,
+        "price": 45438.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908340000,
+        "equity": 466.06848087243213,
+        "price": 45452.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908400000,
+        "equity": 466.06848087243213,
+        "price": 45448.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908460000,
+        "equity": 466.06848087243213,
+        "price": 45439.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908520000,
+        "equity": 466.06848087243213,
+        "price": 45459.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908580000,
+        "equity": 466.06848087243213,
+        "price": 45466.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908640000,
+        "equity": 466.06848087243213,
+        "price": 45513.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908700000,
+        "equity": 466.06848087243213,
+        "price": 45545.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908760000,
+        "equity": 466.06848087243213,
+        "price": 45592.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908820000,
+        "equity": 466.06848087243213,
+        "price": 45551.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908880000,
+        "equity": 466.06848087243213,
+        "price": 45527.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797908940000,
+        "equity": 466.06848087243213,
+        "price": 45560,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909000000,
+        "equity": 466.06848087243213,
+        "price": 45568.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909060000,
+        "equity": 466.06848087243213,
+        "price": 45694,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909120000,
+        "equity": 466.06848087243213,
+        "price": 45718,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909180000,
+        "equity": 466.06848087243213,
+        "price": 45728.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909240000,
+        "equity": 466.06848087243213,
+        "price": 45699.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909300000,
+        "equity": 466.06848087243213,
+        "price": 45735.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909360000,
+        "equity": 466.06848087243213,
+        "price": 45675.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909420000,
+        "equity": 466.06848087243213,
+        "price": 45674.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909480000,
+        "equity": 466.06848087243213,
+        "price": 45582.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909540000,
+        "equity": 466.06848087243213,
+        "price": 45553.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909600000,
+        "equity": 466.06848087243213,
+        "price": 45573.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909660000,
+        "equity": 466.06848087243213,
+        "price": 45595.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909720000,
+        "equity": 466.06848087243213,
+        "price": 45595.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909780000,
+        "equity": 466.06848087243213,
+        "price": 45592.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909840000,
+        "equity": 466.06848087243213,
+        "price": 45589.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909900000,
+        "equity": 466.06848087243213,
+        "price": 45611.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797909960000,
+        "equity": 466.06848087243213,
+        "price": 45605.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910020000,
+        "equity": 466.06848087243213,
+        "price": 45598,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910080000,
+        "equity": 466.06848087243213,
+        "price": 45634.2,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910140000,
+        "equity": 466.06848087243213,
+        "price": 45645.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910200000,
+        "equity": 466.06848087243213,
+        "price": 45665.6,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910260000,
+        "equity": 466.06848087243213,
+        "price": 45673.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910320000,
+        "equity": 466.06848087243213,
+        "price": 45632,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910380000,
+        "equity": 466.06848087243213,
+        "price": 45641.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910440000,
+        "equity": 466.06848087243213,
+        "price": 45620.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910500000,
+        "equity": 466.06848087243213,
+        "price": 45624.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910560000,
+        "equity": 466.06848087243213,
+        "price": 45659.9,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910620000,
+        "equity": 466.06848087243213,
+        "price": 45740,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910680000,
+        "equity": 466.06848087243213,
+        "price": 45731.4,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910740000,
+        "equity": 466.06848087243213,
+        "price": 45710.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910800000,
+        "equity": 466.06848087243213,
+        "price": 45748.1,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910860000,
+        "equity": 466.06848087243213,
+        "price": 45706.5,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910920000,
+        "equity": 466.06848087243213,
+        "price": 45683.8,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797910980000,
+        "equity": 466.06848087243213,
+        "price": 45681.3,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797911040000,
+        "equity": 466.06848087243213,
+        "price": 45694.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
+      },
+      {
+        "ts": 1797911100000,
+        "equity": 466.06848087243213,
+        "price": 45698.7,
+        "strategyVersion": "paper-v3",
+        "valuation": "mark-to-market before hypothetical exit costs"
       }
     ],
     "fundingEvents": [
@@ -81734,8 +81959,8 @@
         "priceMethod": "minute-open proxy, not exchange mark"
       }
     ],
-    "estimatedStopLoss": 1.5203960730607329,
-    "estimatedTakeProfit": 1.287891564201258,
+    "estimatedStopLoss": 1.5170954276299646,
+    "estimatedTakeProfit": 1.2850956654995807,
     "netRewardRisk": 0.8470763553135097,
     "positionVenue": null,
     "positionId": null,
@@ -81755,20 +81980,20 @@
   },
   "strategyVersion": "paper-v3",
   "pendingEntry": {
-    "id": "paper-v3:OKX:1797893760000",
-    "entryAt": 1797893880000,
-    "createdAt": "2026-12-21T22:57:59.095Z",
+    "id": "paper-v3:OKX:1797911100000",
+    "entryAt": 1797911220000,
+    "createdAt": "2026-12-22T03:46:04.987Z",
     "venue": "OKX",
     "decision": {
       "ok": true,
       "signal": "SELL",
       "mode": "experimental-unvalidated",
-      "probabilityUp": 0.43850597212302816,
-      "confidence": 56.149402787697184,
+      "probabilityUp": 0.4358308177262102,
+      "confidence": 56.41691822737898,
       "horizonProbabilities": {
-        "1h": 0.4506483439251997,
-        "4h": 0.41478896588927683,
-        "24h": 0.4502225408972558
+        "1h": 0.4402528241696505,
+        "4h": 0.41902980215662183,
+        "24h": 0.44622057618168115
       },
       "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
       "confidenceKind": "heuristic-score-not-win-probability",
@@ -81778,28 +82003,28 @@
         "supportingHorizons": 0,
         "agreement": 0
       },
-      "reason": "研究模式 SELL；模型原始機率均值 43.9%，不代表實際交易勝率。",
-      "generatedAt": "2026-12-21T22:57:59.095Z",
-      "modelAsOf": 1797890399999,
+      "reason": "研究模式 SELL；模型原始機率均值 43.6%，不代表實際交易勝率。",
+      "generatedAt": "2026-12-22T03:46:04.987Z",
+      "modelAsOf": 1797908399999,
       "marketType": "USDT_M_BTC_PERPETUAL",
       "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
       "venue": "OKX",
-      "candleTs": 1797893760000,
-      "price": 45117,
+      "candleTs": 1797911100000,
+      "price": 45698.7,
       "market": {
-        "candleTs": 1797893760000,
-        "closedAt": 1797893819999,
-        "price": 45117,
-        "open": 45117.4,
-        "high": 45117.4,
-        "low": 45112.4,
-        "atr": 31.014285714285506,
-        "atrPct": 0.0006874190596512514,
-        "rsi": 50.69018404907945,
-        "emaFast": 45112.28415391781,
-        "emaSlow": 45090.73135021129,
-        "momentum5": 0.0007763630717358971,
-        "volumeRatio": 0.3809744118453046
+        "candleTs": 1797911100000,
+        "closedAt": 1797911159999,
+        "price": 45698.7,
+        "open": 45694.6,
+        "high": 45698.8,
+        "low": 45666.5,
+        "atr": 44.59999999999958,
+        "atrPct": 0.000975957740592174,
+        "rsi": 53.744880046811,
+        "emaFast": 45693.32090898571,
+        "emaSlow": 45671.013986156046,
+        "momentum5": -0.0010798262660088875,
+        "volumeRatio": 0.5235188094606287
       },
       "currentRegime": "DOWN",
       "mainValidated": {
@@ -81811,25 +82036,25 @@
       "feedWarnings": []
     },
     "market": {
-      "candleTs": 1797893760000,
-      "closedAt": 1797893819999,
-      "price": 45117,
-      "open": 45117.4,
-      "high": 45117.4,
-      "low": 45112.4,
-      "atr": 31.014285714285506,
-      "atrPct": 0.0006874190596512514,
-      "rsi": 50.69018404907945,
-      "emaFast": 45112.28415391781,
-      "emaSlow": 45090.73135021129,
-      "momentum5": 0.0007763630717358971,
-      "volumeRatio": 0.3809744118453046
+      "candleTs": 1797911100000,
+      "closedAt": 1797911159999,
+      "price": 45698.7,
+      "open": 45694.6,
+      "high": 45698.8,
+      "low": 45666.5,
+      "atr": 44.59999999999958,
+      "atrPct": 0.000975957740592174,
+      "rsi": 53.744880046811,
+      "emaFast": 45693.32090898571,
+      "emaSlow": 45671.013986156046,
+      "momentum5": -0.0010798262660088875,
+      "volumeRatio": 0.5235188094606287
     },
     "run": {
-      "id": "50919882797",
+      "id": "50965963484",
       "attempt": "1",
       "event": "schedule",
-      "codeRevision": "a5a6245359b90f38250a115c5cdbff641e452320"
+      "codeRevision": "edd7290e4a87fb0003557ad3a735124ea319b7d4"
     }
   },
   "pendingExit": null,
@@ -91412,6 +91637,66 @@
         "codeRevision": "a5a6245359b90f38250a115c5cdbff641e452320"
       },
       "action": "PENDING_ENTRY"
+    },
+    {
+      "ok": true,
+      "signal": "SELL",
+      "mode": "experimental-unvalidated",
+      "probabilityUp": 0.4358308177262102,
+      "confidence": 56.41691822737898,
+      "horizonProbabilities": {
+        "1h": 0.4402528241696505,
+        "4h": 0.41902980215662183,
+        "24h": 0.44622057618168115
+      },
+      "probabilityLabel": "模型原始機率均值，未校準為實際交易勝率",
+      "confidenceKind": "heuristic-score-not-win-probability",
+      "evidence": {
+        "validatedVotes": [],
+        "supportingVotes": 0,
+        "supportingHorizons": 0,
+        "agreement": 0
+      },
+      "reason": "研究模式 SELL；模型原始機率均值 43.6%，不代表實際交易勝率。；訊號已保存，下一個完整分鐘開盤模擬成交，於下次執行補算。",
+      "generatedAt": "2026-12-22T03:46:04.987Z",
+      "modelAsOf": 1797908399999,
+      "marketType": "USDT_M_BTC_PERPETUAL",
+      "marketDataSource": "OKX USDT-M BTC-USDT-SWAP",
+      "venue": "OKX",
+      "candleTs": 1797911100000,
+      "price": 45698.7,
+      "market": {
+        "candleTs": 1797911100000,
+        "closedAt": 1797911159999,
+        "price": 45698.7,
+        "open": 45694.6,
+        "high": 45698.8,
+        "low": 45666.5,
+        "atr": 44.59999999999958,
+        "atrPct": 0.000975957740592174,
+        "rsi": 53.744880046811,
+        "emaFast": 45693.32090898571,
+        "emaSlow": 45671.013986156046,
+        "momentum5": -0.0010798262660088875,
+        "volumeRatio": 0.5235188094606287
+      },
+      "currentRegime": "DOWN",
+      "mainValidated": {
+        "1h": false,
+        "4h": false,
+        "24h": false
+      },
+      "derivativesAvailable": true,
+      "feedWarnings": [],
+      "recordedAt": "2026-12-22T03:46:04.987Z",
+      "strategyVersion": "paper-v3",
+      "run": {
+        "id": "50965963484",
+        "attempt": "1",
+        "event": "schedule",
+        "codeRevision": "edd7290e4a87fb0003557ad3a735124ea319b7d4"
+      },
+      "action": "PENDING_ENTRY"
     }
   ],
   "runs": [
@@ -95182,16 +95467,40 @@
         "資金費以公開費率估算，覆蓋可能不完整",
         "尚未模擬維持保證金與交易所強平"
       ]
+    },
+    {
+      "at": "2026-12-22T03:46:04.987Z",
+      "id": "50965963484",
+      "attempt": "1",
+      "event": "schedule",
+      "codeRevision": "edd7290e4a87fb0003557ad3a735124ea319b7d4",
+      "status": "ok",
+      "lastAttemptAt": "2026-12-22T03:46:04.987Z",
+      "lastCheckedCandleAt": "2026-12-22T03:45:59.999Z",
+      "quoteAt": "2026-12-22T03:45:59.999Z",
+      "intervalMinutes": 288.0982,
+      "expectedIntervalMinutes": 5,
+      "processedMinutes": 288,
+      "gap": null,
+      "venue": "OKX",
+      "indicatorContextComplete": true,
+      "execution": "delayed-paper-replay",
+      "fundingModel": "public rate × minute-open proxy; funding history coverage not guaranteed",
+      "limitations": [
+        "非即時交易；排程不保證準點",
+        "資金費以公開費率估算，覆蓋可能不完整",
+        "尚未模擬維持保證金與交易所強平"
+      ]
     }
   ],
   "health": {
     "status": "ok",
-    "lastAttemptAt": "2026-12-21T22:57:59.095Z",
-    "lastCheckedCandleAt": "2026-12-21T22:56:59.999Z",
-    "quoteAt": "2026-12-21T22:56:59.999Z",
-    "intervalMinutes": 414.81028333333336,
+    "lastAttemptAt": "2026-12-22T03:46:04.987Z",
+    "lastCheckedCandleAt": "2026-12-22T03:45:59.999Z",
+    "quoteAt": "2026-12-22T03:45:59.999Z",
+    "intervalMinutes": 288.0982,
     "expectedIntervalMinutes": 5,
-    "processedMinutes": 413,
+    "processedMinutes": 288,
     "gap": null,
     "venue": "OKX",
     "indicatorContextComplete": true,
@@ -95203,5 +95512,5 @@
       "尚未模擬維持保證金與交易所強平"
     ]
   },
-  "totalRuns": 157
+  "totalRuns": 158
 }
