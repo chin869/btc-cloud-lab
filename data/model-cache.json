@@ -1,62 +1,8 @@
 {
   "strategyVersion": "paper-v3",
   "venue": "OKX",
-  "feedKey": "{\"funding\":1798819200000,\"openInterest\":1798844400000,\"longShort\":1798844400000,\"taker\":1798844400000}",
+  "feedKey": "{\"funding\":1798848000000,\"openInterest\":1798866000000,\"longShort\":1798866000000,\"taker\":1798866000000}",
   "candles": [
-    {
-      "t": 1780848000000,
-      "open": 62065,
-      "high": 62299,
-      "low": 61938.3,
-      "close": 62049.9,
-      "volume": 3326.0579,
-      "closedAt": 1780851599999
-    },
-    {
-      "t": 1780851600000,
-      "open": 62049.9,
-      "high": 62291,
-      "low": 62011.1,
-      "close": 62121,
-      "volume": 2386.4677,
-      "closedAt": 1780855199999
-    },
-    {
-      "t": 1780855200000,
-      "open": 62121,
-      "high": 62269.9,
-      "low": 61984,
-      "close": 61999.1,
-      "volume": 1503.7816,
-      "closedAt": 1780858799999
-    },
-    {
-      "t": 1780858800000,
-      "open": 61999.1,
-      "high": 62006.5,
-      "low": 61147,
-      "close": 61300,
-      "volume": 9495.3663,
-      "closedAt": 1780862399999
-    },
-    {
-      "t": 1780862400000,
-      "open": 61299.9,
-      "high": 61942,
-      "low": 61192,
-      "close": 61844,
-      "volume": 4820.4153,
-      "closedAt": 1780865999999
-    },
-    {
-      "t": 1780866000000,
-      "open": 61844.1,
-      "high": 61984,
-      "low": 61626,
-      "close": 61750,
-      "volume": 2238.6073,
-      "closedAt": 1780869599999
-    },
     {
       "t": 1780869600000,
       "open": 61750,
@@ -45002,20 +44948,74 @@
       "close": 47355,
       "volume": 9339.0999,
       "closedAt": 1798847999999
+    },
+    {
+      "t": 1798848000000,
+      "open": 47355,
+      "high": 47355.1,
+      "low": 46367,
+      "close": 46800.2,
+      "volume": 14294.2016,
+      "closedAt": 1798851599999
+    },
+    {
+      "t": 1798851600000,
+      "open": 46800.2,
+      "high": 47274,
+      "low": 46799.5,
+      "close": 47171.8,
+      "volume": 5988.732,
+      "closedAt": 1798855199999
+    },
+    {
+      "t": 1798855200000,
+      "open": 47171.7,
+      "high": 47323.1,
+      "low": 47154.2,
+      "close": 47204.5,
+      "volume": 4330.8328,
+      "closedAt": 1798858799999
+    },
+    {
+      "t": 1798858800000,
+      "open": 47204.5,
+      "high": 47402.4,
+      "low": 47114.4,
+      "close": 47268.2,
+      "volume": 3608.8086,
+      "closedAt": 1798862399999
+    },
+    {
+      "t": 1798862400000,
+      "open": 47268.2,
+      "high": 47268.3,
+      "low": 46923,
+      "close": 46975.2,
+      "volume": 4591.0348,
+      "closedAt": 1798865999999
+    },
+    {
+      "t": 1798866000000,
+      "open": 46975.3,
+      "high": 47092.9,
+      "low": 46700.4,
+      "close": 46859.1,
+      "volume": 6680.4764,
+      "closedAt": 1798869599999
     }
   ],
   "analysis": {
     "main": {
       "version": 3,
-      "generatedAt": "2027-01-02T00:15:05.034Z",
+      "generatedAt": "2027-01-02T06:44:00.245Z",
       "candleCount": 5000,
       "roundTripCostPct": 0.3,
-      "currentRegime": "RANGE",
+      "currentRegime": "DOWN",
       "horizons": {
         "1h": {
           "label": "1H",
           "steps": 1,
-          "currentRegime": "RANGE",
+          "currentRegime": "DOWN",
           "models": [
             {
               "key": "rules",
@@ -45029,11 +45029,11 @@
               },
               "metrics": {
                 "tested": 2410,
-                "signals": 748,
-                "coverage": 0.3103734439834025,
-                "winRate": 0.21524064171122995,
-                "avgNetMove": -0.2697759801540796,
-                "profitFactor": 0.33336291821156633,
+                "signals": 747,
+                "coverage": 0.3099585062240664,
+                "winRate": 0.21552878179384202,
+                "avgNetMove": -0.2697390531957308,
+                "profitFactor": 0.3348032325730852,
                 "positiveFolds": 0,
                 "activeFolds": 5,
                 "totalFolds": 5,
@@ -45051,16 +45051,16 @@
                     "profitFactor": 0.5317745718336551
                   },
                   "RANGE": {
-                    "signals": 402,
-                    "winRate": 0.1890547263681592,
-                    "avgNetMove": -0.31156031466072226,
-                    "profitFactor": 0.20608720405157582
+                    "signals": 401,
+                    "winRate": 0.18952618453865336,
+                    "avgNetMove": -0.3115957258742386,
+                    "profitFactor": 0.20901697954836682
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 19.671325316704504,
+                  "score": 19.692233661654324,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45071,7 +45071,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 19.671325316704504,
+                "score": 19.692233661654324,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45084,9 +45084,9 @@
               "key": "logistic",
               "label": "Logistic",
               "current": {
-                "probabilityUp": 0.5270933114445066,
+                "probabilityUp": 0.5036593453750438,
                 "action": "NEUTRAL",
-                "confidence": 52.70933114445066,
+                "confidence": 50.36593453750437,
                 "edge": 0.32,
                 "rawScore": null
               },
@@ -45149,9 +45149,9 @@
               "key": "ridgeReturn",
               "label": "Ridge Return",
               "current": {
-                "probabilityUp": 0.5012358661805193,
+                "probabilityUp": 0.4837292462850235,
                 "action": "NEUTRAL",
-                "confidence": 50.12358661805193,
+                "confidence": 51.62707537149765,
                 "edge": 0.32,
                 "rawScore": null
               },
@@ -45214,46 +45214,46 @@
               "key": "naiveBayes",
               "label": "Naive Bayes",
               "current": {
-                "probabilityUp": 0.6649161428146588,
+                "probabilityUp": 0.6790327154662827,
                 "action": "NEUTRAL",
-                "confidence": 66.49161428146589,
+                "confidence": 67.90327154662828,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2410,
-                "signals": 478,
-                "coverage": 0.1983402489626556,
-                "winRate": 0.28870292887029286,
-                "avgNetMove": -0.3332889484727216,
-                "profitFactor": 0.3414114494512779,
+                "signals": 464,
+                "coverage": 0.19253112033195022,
+                "winRate": 0.29094827586206895,
+                "avgNetMove": -0.34530921493344124,
+                "profitFactor": 0.33770338676118655,
                 "positiveFolds": 0,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 45,
-                    "winRate": 0.24444444444444444,
-                    "avgNetMove": -0.34737676476743945,
-                    "profitFactor": 0.1985814489927353
+                    "signals": 39,
+                    "winRate": 0.28205128205128205,
+                    "avgNetMove": -0.3573761460411048,
+                    "profitFactor": 0.21747158214463017
                   },
                   "DOWN": {
-                    "signals": 277,
-                    "winRate": 0.296028880866426,
-                    "avgNetMove": -0.36638869176230726,
-                    "profitFactor": 0.37146993948201673
+                    "signals": 278,
+                    "winRate": 0.29136690647482016,
+                    "avgNetMove": -0.37614237472076956,
+                    "profitFactor": 0.3610030418487697
                   },
                   "RANGE": {
-                    "signals": 156,
-                    "winRate": 0.28846153846153844,
-                    "avgNetMove": -0.27045189318760887,
-                    "profitFactor": 0.3074726178367807
+                    "signals": 147,
+                    "winRate": 0.2925170068027211,
+                    "avgNetMove": -0.28379745483768487,
+                    "profitFactor": 0.3100621035087922
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 23.543426051466067,
+                  "score": 23.460195011676,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45264,7 +45264,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 23.543426051466067,
+                "score": 23.460195011676,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45277,46 +45277,46 @@
               "key": "stumps",
               "label": "Stump Ensemble",
               "current": {
-                "probabilityUp": 0.659794871794872,
+                "probabilityUp": 0.6481690140845072,
                 "action": "NEUTRAL",
-                "confidence": 65.9794871794872,
+                "confidence": 64.81690140845072,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2410,
-                "signals": 610,
-                "coverage": 0.25311203319502074,
-                "winRate": 0.2442622950819672,
-                "avgNetMove": -0.3270087804228794,
-                "profitFactor": 0.2680506076128816,
+                "signals": 654,
+                "coverage": 0.2713692946058091,
+                "winRate": 0.2400611620795107,
+                "avgNetMove": -0.33237424654421704,
+                "profitFactor": 0.26025784764327725,
                 "positiveFolds": 0,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 92,
-                    "winRate": 0.17391304347826086,
-                    "avgNetMove": -0.35975880484640715,
-                    "profitFactor": 0.154310628499072
+                    "signals": 93,
+                    "winRate": 0.17204301075268819,
+                    "avgNetMove": -0.3604762563659438,
+                    "profitFactor": 0.15264721206180015
                   },
                   "DOWN": {
-                    "signals": 249,
-                    "winRate": 0.27710843373493976,
-                    "avgNetMove": -0.35447505057779155,
-                    "profitFactor": 0.33937022429407676
+                    "signals": 272,
+                    "winRate": 0.27205882352941174,
+                    "avgNetMove": -0.35015393608047585,
+                    "profitFactor": 0.3337351070331953
                   },
                   "RANGE": {
-                    "signals": 269,
-                    "winRate": 0.2379182156133829,
-                    "avgNetMove": -0.2903838602907687,
-                    "profitFactor": 0.21716710431710556
+                    "signals": 289,
+                    "winRate": 0.23183391003460208,
+                    "avgNetMove": -0.30659721378545224,
+                    "profitFactor": 0.2041574811282013
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 20.558185047280116,
+                  "score": 20.15679641468141,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45327,7 +45327,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 20.558185047280116,
+                "score": 20.15679641468141,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45351,7 +45351,7 @@
         "4h": {
           "label": "4H",
           "steps": 4,
-          "currentRegime": "RANGE",
+          "currentRegime": "DOWN",
           "models": [
             {
               "key": "rules",
@@ -45367,18 +45367,18 @@
                 "tested": 2408,
                 "signals": 1484,
                 "coverage": 0.6162790697674418,
-                "winRate": 0.33692722371967654,
-                "avgNetMove": -0.23767873471732676,
-                "profitFactor": 0.586236996810425,
+                "winRate": 0.33827493261455527,
+                "avgNetMove": -0.23502448089733438,
+                "profitFactor": 0.5903313807362579,
                 "positiveFolds": 0,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 221,
-                    "winRate": 0.3393665158371041,
-                    "avgNetMove": -0.433856166118096,
-                    "profitFactor": 0.38640456354962754
+                    "signals": 219,
+                    "winRate": 0.3333333333333333,
+                    "avgNetMove": -0.45083462269262853,
+                    "profitFactor": 0.3681624257880506
                   },
                   "DOWN": {
                     "signals": 530,
@@ -45387,16 +45387,16 @@
                     "profitFactor": 0.7653283879308723
                   },
                   "RANGE": {
-                    "signals": 733,
-                    "winRate": 0.330150068212824,
-                    "avgNetMove": -0.23679763793799963,
-                    "profitFactor": 0.4915842282186452
+                    "signals": 735,
+                    "winRate": 0.3346938775510204,
+                    "avgNetMove": -0.22691589970353562,
+                    "profitFactor": 0.5098993810002673
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 28.831330966030823,
+                  "score": 28.978755665072185,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45407,7 +45407,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 28.831330966030823,
+                "score": 28.978755665072185,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45420,46 +45420,46 @@
               "key": "logistic",
               "label": "Logistic",
               "current": {
-                "probabilityUp": 0.545915642399745,
+                "probabilityUp": 0.5124795112549803,
                 "action": "NEUTRAL",
-                "confidence": 54.5915642399745,
+                "confidence": 51.24795112549803,
                 "edge": 0.09,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2408,
-                "signals": 134,
-                "coverage": 0.05564784053156146,
-                "winRate": 0.48507462686567165,
-                "avgNetMove": -0.29637435097584525,
-                "profitFactor": 0.728637097619575,
+                "signals": 130,
+                "coverage": 0.05398671096345515,
+                "winRate": 0.4846153846153846,
+                "avgNetMove": -0.31370501177526955,
+                "profitFactor": 0.7200326453866486,
                 "positiveFolds": 0,
                 "activeFolds": 1,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 25,
-                    "winRate": 0.2,
-                    "avgNetMove": -0.6846500398350799,
-                    "profitFactor": 0.20349681854999901
+                    "signals": 24,
+                    "winRate": 0.20833333333333334,
+                    "avgNetMove": -0.7071849461947747,
+                    "profitFactor": 0.20486785398659801
                   },
                   "DOWN": {
-                    "signals": 59,
-                    "winRate": 0.5423728813559322,
-                    "avgNetMove": -0.6131944400955064,
-                    "profitFactor": 0.6523077785175725
+                    "signals": 56,
+                    "winRate": 0.5535714285714286,
+                    "avgNetMove": -0.6201421199241036,
+                    "profitFactor": 0.6566551591395466
                   },
                   "RANGE": {
                     "signals": 50,
-                    "winRate": 0.56,
-                    "avgNetMove": 0.27161119861497285,
-                    "profitFactor": 1.6526495806091765
+                    "winRate": 0.54,
+                    "avgNetMove": 0.21837491787278776,
+                    "profitFactor": 1.4711574648066221
                   }
                 },
                 "avgEdge": 0.274,
                 "validation": {
                   "passed": false,
-                  "score": 40.36107019441345,
+                  "score": 39.98231002090486,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45470,7 +45470,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 40.36107019441345,
+                "score": 39.98231002090486,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45483,34 +45483,34 @@
               "key": "ridgeReturn",
               "label": "Ridge Return",
               "current": {
-                "probabilityUp": 0.5190507283660324,
+                "probabilityUp": 0.4714389208959576,
                 "action": "NEUTRAL",
-                "confidence": 51.90507283660324,
+                "confidence": 52.85610791040424,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2408,
-                "signals": 100,
-                "coverage": 0.04152823920265781,
-                "winRate": 0.43,
-                "avgNetMove": -0.5942537117024469,
-                "profitFactor": 0.5458693112290827,
+                "signals": 97,
+                "coverage": 0.04028239202657807,
+                "winRate": 0.422680412371134,
+                "avgNetMove": -0.6569705280841883,
+                "profitFactor": 0.5124787027549471,
                 "positiveFolds": 0,
                 "activeFolds": 1,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 26,
-                    "winRate": 0.19230769230769232,
-                    "avgNetMove": -1.0056376552438158,
-                    "profitFactor": 0.1432848653590854
+                    "signals": 24,
+                    "winRate": 0.16666666666666666,
+                    "avgNetMove": -1.132017669181568,
+                    "profitFactor": 0.10568202523410852
                   },
                   "DOWN": {
-                    "signals": 28,
-                    "winRate": 0.5357142857142857,
-                    "avgNetMove": -1.3426792038299447,
-                    "profitFactor": 0.5144445177415246
+                    "signals": 27,
+                    "winRate": 0.5185185185185185,
+                    "avgNetMove": -1.5138497310052443,
+                    "profitFactor": 0.4720958204598239
                   },
                   "RANGE": {
                     "signals": 46,
@@ -45522,7 +45522,7 @@
                 "avgEdge": 0.27,
                 "validation": {
                   "passed": false,
-                  "score": 30.548259099284397,
+                  "score": 28.781551637628947,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45533,7 +45533,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 30.548259099284397,
+                "score": 28.781551637628947,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45546,19 +45546,19 @@
               "key": "naiveBayes",
               "label": "Naive Bayes",
               "current": {
-                "probabilityUp": 0.9811661236327387,
+                "probabilityUp": 0.8807178133793644,
                 "action": "LONG",
-                "confidence": 97,
+                "confidence": 88.07178133793644,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2408,
-                "signals": 1314,
-                "coverage": 0.5456810631229236,
-                "winRate": 0.3493150684931507,
-                "avgNetMove": -0.35259128714777316,
-                "profitFactor": 0.46816672401415255,
+                "signals": 1317,
+                "coverage": 0.5469269102990033,
+                "winRate": 0.3477600607441154,
+                "avgNetMove": -0.3556808555182767,
+                "profitFactor": 0.4656485288163925,
                 "positiveFolds": 0,
                 "activeFolds": 5,
                 "totalFolds": 5,
@@ -45570,22 +45570,22 @@
                     "profitFactor": 0.44150551937123056
                   },
                   "DOWN": {
-                    "signals": 475,
-                    "winRate": 0.40210526315789474,
-                    "avgNetMove": -0.4700759236155129,
-                    "profitFactor": 0.4736658630932324
+                    "signals": 478,
+                    "winRate": 0.39748953974895396,
+                    "avgNetMove": -0.4721300998868413,
+                    "profitFactor": 0.47091626779232887
                   },
                   "RANGE": {
                     "signals": 613,
                     "winRate": 0.30505709624796085,
-                    "avgNetMove": -0.2552290203168017,
-                    "profitFactor": 0.47373771658962766
+                    "avgNetMove": -0.2596900502953577,
+                    "profitFactor": 0.4701928254837355
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 27.400229051565084,
+                  "score": 27.229587141722543,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45596,7 +45596,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 27.400229051565084,
+                "score": 27.229587141722543,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45609,46 +45609,46 @@
               "key": "stumps",
               "label": "Stump Ensemble",
               "current": {
-                "probabilityUp": 0.7700350058343057,
+                "probabilityUp": 0.7570327102803738,
                 "action": "NEUTRAL",
-                "confidence": 77.00350058343057,
+                "confidence": 75.70327102803738,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2408,
-                "signals": 735,
-                "coverage": 0.30523255813953487,
-                "winRate": 0.34829931972789113,
-                "avgNetMove": -0.3625912805431846,
-                "profitFactor": 0.45748203501187545,
-                "positiveFolds": 0,
+                "signals": 771,
+                "coverage": 0.32018272425249167,
+                "winRate": 0.3631647211413748,
+                "avgNetMove": -0.3198403072281162,
+                "profitFactor": 0.5080494335584492,
+                "positiveFolds": 1,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 61,
-                    "winRate": 0.3114754098360656,
-                    "avgNetMove": -0.373009221802896,
-                    "profitFactor": 0.42583174788380473
+                    "signals": 71,
+                    "winRate": 0.36619718309859156,
+                    "avgNetMove": -0.2230912084407356,
+                    "profitFactor": 0.6103188332613223
                   },
                   "DOWN": {
-                    "signals": 380,
-                    "winRate": 0.3763157894736842,
-                    "avgNetMove": -0.4451226152734542,
-                    "profitFactor": 0.4441386060300955
+                    "signals": 397,
+                    "winRate": 0.3853904282115869,
+                    "avgNetMove": -0.43374867864666117,
+                    "profitFactor": 0.4472796197222314
                   },
                   "RANGE": {
-                    "signals": 294,
-                    "winRate": 0.3197278911564626,
-                    "avgNetMove": -0.2537565811746641,
-                    "profitFactor": 0.4935594841201638
+                    "signals": 303,
+                    "winRate": 0.3333333333333333,
+                    "avgNetMove": -0.19326460610845142,
+                    "profitFactor": 0.6071687138721292
                   }
                 },
                 "avgEdge": 0.32,
                 "validation": {
                   "passed": false,
-                  "score": 27.12912677008869,
+                  "score": 30.624724335333912,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45659,7 +45659,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 27.12912677008869,
+                "score": 30.624724335333912,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45683,52 +45683,52 @@
         "24h": {
           "label": "24H",
           "steps": 24,
-          "currentRegime": "RANGE",
+          "currentRegime": "DOWN",
           "models": [
             {
               "key": "rules",
               "label": "規則基準",
               "current": {
-                "probabilityUp": 0.1426865671641791,
+                "probabilityUp": 0.08000000000000002,
                 "action": "SHORT",
-                "confidence": 85.73134328358209,
+                "confidence": 92,
                 "edge": 0.32,
-                "rawScore": -0.8507462686567164
+                "rawScore": -1
               },
               "metrics": {
                 "tested": 2398,
-                "signals": 1379,
-                "coverage": 0.5750625521267723,
-                "winRate": 0.34807831762146485,
-                "avgNetMove": -0.4104259429614912,
-                "profitFactor": 0.7165962390046509,
+                "signals": 1374,
+                "coverage": 0.572977481234362,
+                "winRate": 0.3508005822416303,
+                "avgNetMove": -0.3928755944981454,
+                "profitFactor": 0.7263294656917993,
                 "positiveFolds": 2,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 298,
-                    "winRate": 0.15100671140939598,
-                    "avgNetMove": -1.9279668347177374,
-                    "profitFactor": 0.15506214614191896
+                    "signals": 293,
+                    "winRate": 0.15358361774744028,
+                    "avgNetMove": -1.9046912554978868,
+                    "profitFactor": 0.15890873196119643
                   },
                   "DOWN": {
-                    "signals": 640,
-                    "winRate": 0.3921875,
-                    "avgNetMove": 0.08843792784901547,
-                    "profitFactor": 1.0675655921559262
+                    "signals": 641,
+                    "winRate": 0.3915756630265211,
+                    "avgNetMove": 0.08652695227568764,
+                    "profitFactor": 1.0661192159175419
                   },
                   "RANGE": {
-                    "signals": 441,
-                    "winRate": 0.41723356009070295,
-                    "avgNetMove": -0.10894225038861886,
-                    "profitFactor": 0.8997819917844546
+                    "signals": 440,
+                    "winRate": 0.42272727272727273,
+                    "avgNetMove": -0.08454614860974315,
+                    "profitFactor": 0.9208719055781261
                   }
                 },
                 "avgEdge": 0.25,
                 "validation": {
                   "passed": false,
-                  "score": 31.690296707606045,
+                  "score": 32.231862200284546,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45739,7 +45739,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 31.690296707606045,
+                "score": 32.231862200284546,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45752,46 +45752,46 @@
               "key": "logistic",
               "label": "Logistic",
               "current": {
-                "probabilityUp": 0.5147605749375276,
+                "probabilityUp": 0.513262526852134,
                 "action": "NEUTRAL",
-                "confidence": 51.476057493752755,
-                "edge": 0.03,
+                "confidence": 51.326252685213404,
+                "edge": 0.05,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2398,
-                "signals": 98,
-                "coverage": 0.0408673894912427,
-                "winRate": 0.4897959183673469,
-                "avgNetMove": 0.5664308935597632,
-                "profitFactor": 1.6172596531862158,
+                "signals": 102,
+                "coverage": 0.042535446205170975,
+                "winRate": 0.5098039215686274,
+                "avgNetMove": 0.5203790000207147,
+                "profitFactor": 1.541730906596975,
                 "positiveFolds": 1,
                 "activeFolds": 2,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 3,
-                    "winRate": 1,
-                    "avgNetMove": 2.2273113797662023,
-                    "profitFactor": 99
+                    "signals": 6,
+                    "winRate": 0.8333333333333334,
+                    "avgNetMove": 1.8058090711589614,
+                    "profitFactor": 13.086913137363467
                   },
                   "DOWN": {
-                    "signals": 68,
-                    "winRate": 0.5441176470588235,
-                    "avgNetMove": 0.8618150297306806,
-                    "profitFactor": 1.7603300321728528
+                    "signals": 67,
+                    "winRate": 0.5373134328358209,
+                    "avgNetMove": 0.7596821184233129,
+                    "profitFactor": 1.6024808180263614
                   },
                   "RANGE": {
-                    "signals": 27,
-                    "winRate": 0.2962962962962963,
-                    "avgNetMove": -0.36204179970844713,
-                    "profitFactor": 0.23951527886789145
+                    "signals": 29,
+                    "winRate": 0.3793103448275862,
+                    "avgNetMove": -0.298444771006994,
+                    "profitFactor": 0.3131836235656418
                   }
                 },
                 "avgEdge": 0.266,
                 "validation": {
                   "passed": false,
-                  "score": 69.28692868877171,
+                  "score": 69.01116357618797,
                   "reasons": [
                     "跨時間折數一致性不足",
                     "跨盤勢穩定性不足"
@@ -45800,7 +45800,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 69.28692868877171,
+                "score": 69.01116357618797,
                 "reasons": [
                   "跨時間折數一致性不足",
                   "跨盤勢穩定性不足"
@@ -45811,46 +45811,46 @@
               "key": "ridgeReturn",
               "label": "Ridge Return",
               "current": {
-                "probabilityUp": 0.4466079171213782,
+                "probabilityUp": 0.4231101653205968,
                 "action": "NEUTRAL",
-                "confidence": 55.33920828786218,
-                "edge": 0.18,
+                "confidence": 57.68898346794032,
+                "edge": 0.15,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2398,
-                "signals": 172,
-                "coverage": 0.07172643869891576,
-                "winRate": 0.4186046511627907,
-                "avgNetMove": -0.10411537476621127,
-                "profitFactor": 0.9050640321445536,
+                "signals": 127,
+                "coverage": 0.05296080066722268,
+                "winRate": 0.33858267716535434,
+                "avgNetMove": -0.6131761234671743,
+                "profitFactor": 0.5424636672801577,
                 "positiveFolds": 0,
                 "activeFolds": 2,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 69,
-                    "winRate": 0.42028985507246375,
-                    "avgNetMove": -0.09799337126647474,
-                    "profitFactor": 0.9186219515714924
+                    "signals": 56,
+                    "winRate": 0.4107142857142857,
+                    "avgNetMove": -0.3093877344471503,
+                    "profitFactor": 0.7501705119619235
                   },
                   "DOWN": {
-                    "signals": 30,
-                    "winRate": 0.5,
-                    "avgNetMove": -0.4399924791173055,
-                    "profitFactor": 0.7106803811474439
+                    "signals": 20,
+                    "winRate": 0.3,
+                    "avgNetMove": -1.5667446814481687,
+                    "profitFactor": 0.30733274857186704
                   },
                   "RANGE": {
-                    "signals": 73,
-                    "winRate": 0.3835616438356164,
-                    "avgNetMove": 0.02812976070024095,
-                    "profitFactor": 1.0342706797700625
+                    "signals": 51,
+                    "winRate": 0.27450980392156865,
+                    "avgNetMove": -0.572799233771125,
+                    "profitFactor": 0.4747165094229691
                   }
                 },
-                "avgEdge": 0.22600000000000003,
+                "avgEdge": 0.23000000000000004,
                 "validation": {
                   "passed": false,
-                  "score": 39.553351419404464,
+                  "score": 21.437264932231315,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45861,7 +45861,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 39.553351419404464,
+                "score": 21.437264932231315,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45874,46 +45874,46 @@
               "key": "naiveBayes",
               "label": "Naive Bayes",
               "current": {
-                "probabilityUp": 0.3736033953334232,
+                "probabilityUp": 0.5197779227236221,
                 "action": "NEUTRAL",
-                "confidence": 62.63966046665768,
+                "confidence": 51.97779227236221,
                 "edge": 0.32,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2398,
-                "signals": 1541,
-                "coverage": 0.6426188490408674,
-                "winRate": 0.44127190136275146,
-                "avgNetMove": -0.42013001235652586,
-                "profitFactor": 0.6785836132956449,
+                "signals": 1573,
+                "coverage": 0.6559633027522935,
+                "winRate": 0.4405594405594406,
+                "avgNetMove": -0.43133486373299973,
+                "profitFactor": 0.6725796136606956,
                 "positiveFolds": 1,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 258,
-                    "winRate": 0.49224806201550386,
-                    "avgNetMove": -0.15739054941235833,
-                    "profitFactor": 0.8697813717846564
+                    "signals": 255,
+                    "winRate": 0.48627450980392156,
+                    "avgNetMove": -0.15030003536933978,
+                    "profitFactor": 0.8759394871811328
                   },
                   "DOWN": {
-                    "signals": 544,
-                    "winRate": 0.4264705882352941,
-                    "avgNetMove": -0.899226218312724,
-                    "profitFactor": 0.5292389630277051
+                    "signals": 555,
+                    "winRate": 0.4252252252252252,
+                    "avgNetMove": -0.911986769256499,
+                    "profitFactor": 0.521895061020535
                   },
                   "RANGE": {
-                    "signals": 739,
-                    "winRate": 0.43437077131258456,
-                    "avgNetMove": -0.1591806827211045,
-                    "profitFactor": 0.8226562945593932
+                    "signals": 763,
+                    "winRate": 0.436435124508519,
+                    "avgNetMove": -0.17563640195998706,
+                    "profitFactor": 0.8098142117610512
                   }
                 },
-                "avgEdge": 0.32,
+                "avgEdge": 0.312,
                 "validation": {
                   "passed": false,
-                  "score": 34.08643284826209,
+                  "score": 33.812463564500845,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45924,7 +45924,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 34.08643284826209,
+                "score": 33.812463564500845,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -45937,46 +45937,46 @@
               "key": "stumps",
               "label": "Stump Ensemble",
               "current": {
-                "probabilityUp": 0.6713872452333991,
+                "probabilityUp": 0.727311549660304,
                 "action": "NEUTRAL",
-                "confidence": 67.1387245233399,
+                "confidence": 72.7311549660304,
                 "edge": 0.28,
                 "rawScore": null
               },
               "metrics": {
                 "tested": 2398,
-                "signals": 699,
-                "coverage": 0.29149291075896583,
-                "winRate": 0.44635193133047213,
-                "avgNetMove": -0.7278581567947328,
-                "profitFactor": 0.5884417762927082,
+                "signals": 690,
+                "coverage": 0.2877397831526272,
+                "winRate": 0.45362318840579713,
+                "avgNetMove": -0.704822724987771,
+                "profitFactor": 0.5962743615763746,
                 "positiveFolds": 2,
                 "activeFolds": 5,
                 "totalFolds": 5,
                 "regimes": {
                   "UP": {
-                    "signals": 19,
+                    "signals": 24,
                     "winRate": 1,
-                    "avgNetMove": 4.5092814324233546,
+                    "avgNetMove": 4.221267308944964,
                     "profitFactor": 99
                   },
                   "DOWN": {
-                    "signals": 522,
-                    "winRate": 0.446360153256705,
-                    "avgNetMove": -0.891836997033026,
-                    "profitFactor": 0.5388826602295053
+                    "signals": 527,
+                    "winRate": 0.43833017077798864,
+                    "avgNetMove": -0.9321566402101799,
+                    "profitFactor": 0.516334533290391
                   },
                   "RANGE": {
-                    "signals": 158,
-                    "winRate": 0.379746835443038,
-                    "avgNetMove": -0.8158878883817876,
-                    "profitFactor": 0.4311667928809564
+                    "signals": 139,
+                    "winRate": 0.4172661870503597,
+                    "avgNetMove": -0.6934643616221309,
+                    "profitFactor": 0.4897899426244884
                   }
                 },
                 "avgEdge": 0.31200000000000006,
                 "validation": {
                   "passed": false,
-                  "score": 29.887472057238394,
+                  "score": 33.19050202198371,
                   "reasons": [
                     "扣成本後平均淨變動≤0",
                     "Profit Factor 未達 1.05",
@@ -45987,7 +45987,7 @@
               },
               "validation": {
                 "passed": false,
-                "score": 29.887472057238394,
+                "score": 33.19050202198371,
                 "reasons": [
                   "扣成本後平均淨變動≤0",
                   "Profit Factor 未達 1.05",
@@ -46016,36 +46016,36 @@
       "available": true,
       "coverage": {
         "funding": {
-          "count": 351,
-          "hours": 3144,
-          "days": 131,
+          "count": 352,
+          "hours": 3152,
+          "days": 131.33333333333334,
           "start": 1787500800000,
-          "end": 1798819200000
+          "end": 1798848000000
         },
         "openInterest": {
-          "count": 1732,
-          "hours": 1731,
-          "days": 72.125,
+          "count": 1738,
+          "hours": 1737,
+          "days": 72.375,
           "start": 1792612800000,
-          "end": 1798844400000
+          "end": 1798866000000
         },
         "longShort": {
-          "count": 1732,
-          "hours": 1731,
-          "days": 72.125,
+          "count": 1738,
+          "hours": 1737,
+          "days": 72.375,
           "start": 1792612800000,
-          "end": 1798844400000
+          "end": 1798866000000
         },
         "taker": {
-          "count": 1732,
-          "hours": 1731,
-          "days": 72.125,
+          "count": 1738,
+          "hours": 1737,
+          "days": 72.375,
           "start": 1792612800000,
-          "end": 1798844400000
+          "end": 1798866000000
         }
       },
-      "alignedCount": 1728,
-      "generatedAt": "2027-01-02T00:15:05.044Z",
+      "alignedCount": 1734,
+      "generatedAt": "2027-01-02T06:44:00.256Z",
       "horizons": {
         "1h": {
           "available": true,
@@ -46054,13 +46054,13 @@
               "key": "derivLogistic",
               "label": "Derivatives Logistic",
               "current": {
-                "probabilityUp": 0.5025315239266948,
-                "confidence": 50.25315239266948,
+                "probabilityUp": 0.46940675037033364,
+                "confidence": 53.059324962966635,
                 "action": "NEUTRAL",
                 "edge": 0.3
               },
               "metrics": {
-                "tested": 778,
+                "tested": 780,
                 "signals": 0,
                 "coverage": 0,
                 "winRate": 0,
@@ -46108,18 +46108,18 @@
               "key": "derivRidge",
               "label": "Derivatives Ridge",
               "current": {
-                "probabilityUp": 0.5194699351010451,
-                "confidence": 51.94699351010451,
+                "probabilityUp": 0.4329034265060249,
+                "confidence": 56.70965734939751,
                 "action": "NEUTRAL",
                 "edge": 0.3
               },
               "metrics": {
-                "tested": 778,
-                "signals": 68,
-                "coverage": 0.08740359897172237,
-                "winRate": 0.45588235294117646,
-                "avgNetMove": 0.00015496306974722412,
-                "profitFactor": 1.0003258326079225,
+                "tested": 780,
+                "signals": 69,
+                "coverage": 0.08846153846153847,
+                "winRate": 0.463768115942029,
+                "avgNetMove": 0.0020089519305825404,
+                "profitFactor": 1.004286235774671,
                 "positiveFolds": 1,
                 "totalFolds": 3,
                 "regimes": {
@@ -46128,8 +46128,8 @@
                     "avgNetMove": -0.15799783216039204
                   },
                   "DOWN": {
-                    "signals": 31,
-                    "avgNetMove": 0.21754201287693595
+                    "signals": 32,
+                    "avgNetMove": 0.21474633105163746
                   },
                   "RANGE": {
                     "signals": 28,
@@ -46161,7 +46161,7 @@
             "confidence": 50,
             "reason": "沒有衍生品模型通過短期完整驗證"
           },
-          "sampleCount": 1727,
+          "sampleCount": 1733,
           "folds": 3
         },
         "4h": {
@@ -46171,18 +46171,18 @@
               "key": "derivLogistic",
               "label": "Derivatives Logistic",
               "current": {
-                "probabilityUp": 0.5500659925979171,
-                "confidence": 55.00659925979171,
+                "probabilityUp": 0.5090127082620014,
+                "confidence": 50.90127082620014,
                 "action": "NEUTRAL",
                 "edge": 0.3
               },
               "metrics": {
-                "tested": 776,
-                "signals": 6,
-                "coverage": 0.007731958762886598,
-                "winRate": 0.5,
-                "avgNetMove": -0.15666969897299576,
-                "profitFactor": 0.887640734057183,
+                "tested": 779,
+                "signals": 7,
+                "coverage": 0.008985879332477536,
+                "winRate": 0.42857142857142855,
+                "avgNetMove": -0.20819137872808705,
+                "profitFactor": 0.8359499183217368,
                 "positiveFolds": 0,
                 "totalFolds": 3,
                 "regimes": {
@@ -46195,8 +46195,8 @@
                     "avgNetMove": -0.15666969897299576
                   },
                   "RANGE": {
-                    "signals": 0,
-                    "avgNetMove": 0
+                    "signals": 1,
+                    "avgNetMove": -0.5173214572586347
                   }
                 },
                 "validation": {
@@ -46225,18 +46225,18 @@
               "key": "derivRidge",
               "label": "Derivatives Ridge",
               "current": {
-                "probabilityUp": 0.5868912518302817,
-                "confidence": 58.68912518302817,
+                "probabilityUp": 0.4817476594470214,
+                "confidence": 51.825234055297855,
                 "action": "NEUTRAL",
                 "edge": 0.3
               },
               "metrics": {
-                "tested": 776,
-                "signals": 64,
-                "coverage": 0.08247422680412371,
-                "winRate": 0.515625,
-                "avgNetMove": 0.38339675712281934,
-                "profitFactor": 1.5807408108538912,
+                "tested": 779,
+                "signals": 63,
+                "coverage": 0.08087291399229782,
+                "winRate": 0.5238095238095238,
+                "avgNetMove": 0.3948749325532453,
+                "profitFactor": 1.5935538573729398,
                 "positiveFolds": 1,
                 "totalFolds": 3,
                 "regimes": {
@@ -46245,8 +46245,8 @@
                     "avgNetMove": 0.6361877765650104
                   },
                   "DOWN": {
-                    "signals": 27,
-                    "avgNetMove": 1.2557009631470075
+                    "signals": 26,
+                    "avgNetMove": 1.317063626921662
                   },
                   "RANGE": {
                     "signals": 29,
@@ -46276,7 +46276,7 @@
             "confidence": 50,
             "reason": "沒有衍生品模型通過短期完整驗證"
           },
-          "sampleCount": 1724,
+          "sampleCount": 1730,
           "folds": 3
         },
         "24h": {
@@ -46286,32 +46286,32 @@
               "key": "derivLogistic",
               "label": "Derivatives Logistic",
               "current": {
-                "probabilityUp": 0.48287925585222763,
-                "confidence": 51.712074414777234,
+                "probabilityUp": 0.4996089037759674,
+                "confidence": 50.03910962240326,
                 "action": "NEUTRAL",
                 "edge": 0.04
               },
               "metrics": {
-                "tested": 767,
-                "signals": 165,
-                "coverage": 0.2151238591916558,
-                "winRate": 0.46060606060606063,
-                "avgNetMove": -0.6415731512010932,
-                "profitFactor": 0.7139377808531188,
-                "positiveFolds": 0,
+                "tested": 770,
+                "signals": 271,
+                "coverage": 0.35194805194805195,
+                "winRate": 0.4907749077490775,
+                "avgNetMove": -0.1425277534379651,
+                "profitFactor": 0.9109550802053342,
+                "positiveFolds": 1,
                 "totalFolds": 3,
                 "regimes": {
                   "UP": {
-                    "signals": 46,
-                    "avgNetMove": 2.0229204759804036
+                    "signals": 69,
+                    "avgNetMove": 1.1217382979191883
                   },
                   "DOWN": {
-                    "signals": 27,
-                    "avgNetMove": -3.3112359903416917
+                    "signals": 46,
+                    "avgNetMove": -0.9383111660838316
                   },
                   "RANGE": {
-                    "signals": 92,
-                    "avgNetMove": -1.1903319576527525
+                    "signals": 156,
+                    "avgNetMove": -0.46706826986061645
                   }
                 },
                 "validation": {
@@ -46338,32 +46338,32 @@
               "key": "derivRidge",
               "label": "Derivatives Ridge",
               "current": {
-                "probabilityUp": 0.4808700486306078,
-                "confidence": 51.91299513693922,
+                "probabilityUp": 0.44883318887671686,
+                "confidence": 55.116681112328315,
                 "action": "NEUTRAL",
                 "edge": 0.3
               },
               "metrics": {
-                "tested": 767,
-                "signals": 310,
-                "coverage": 0.4041720990873533,
-                "winRate": 0.5096774193548387,
-                "avgNetMove": 0.36111516045335756,
-                "profitFactor": 1.306769331674848,
+                "tested": 770,
+                "signals": 289,
+                "coverage": 0.37532467532467534,
+                "winRate": 0.5155709342560554,
+                "avgNetMove": 0.4759551745574102,
+                "profitFactor": 1.4299780293342554,
                 "positiveFolds": 2,
                 "totalFolds": 3,
                 "regimes": {
                   "UP": {
-                    "signals": 62,
-                    "avgNetMove": 0.9622041572812051
+                    "signals": 58,
+                    "avgNetMove": 1.015789113873169
                   },
                   "DOWN": {
-                    "signals": 59,
-                    "avgNetMove": 1.5891437875204975
+                    "signals": 55,
+                    "avgNetMove": 1.6957791705254515
                   },
                   "RANGE": {
-                    "signals": 189,
-                    "avgNetMove": -0.21942032526245148
+                    "signals": 176,
+                    "avgNetMove": -0.08313964509347822
                   }
                 },
                 "validation": {
@@ -46383,25 +46383,25 @@
             "confidence": 50,
             "reason": "沒有衍生品模型通過短期完整驗證"
           },
-          "sampleCount": 1704,
+          "sampleCount": 1710,
           "folds": 3
         }
       },
       "latestSnapshot": {
-        "funding": 0.0022516875635,
-        "oiNow": 33655.89630000016,
-        "oiChg4": -4.457937231708797,
-        "longShort": 2.1728821106534566,
-        "takerRatio": 0.9411015724001628,
-        "imbalance": -0.030342784961535803
+        "funding": -0.00393651081857,
+        "oiNow": 33937.737900000146,
+        "oiChg4": 1.1688294634595753,
+        "longShort": 2.1716312557351594,
+        "takerRatio": 1.200387154884582,
+        "imbalance": 0.09106904411787153
       },
       "note": "衍生品增強模型只在公開衍生品資料實際覆蓋的短期區間驗證，不把短期結果當成長期證明。"
     },
     "derivativeError": null,
     "feedWarnings": [],
     "venue": "OKX",
-    "generatedAt": "2027-01-02T00:15:05.307Z",
-    "modelAsOf": 1798847999999,
+    "generatedAt": "2027-01-02T06:44:00.575Z",
+    "modelAsOf": 1798869599999,
     "historyLength": 5000
   }
 }
